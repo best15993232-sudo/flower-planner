@@ -1,7 +1,7 @@
 {
  "about": "지역 페이지 기록(내용 지문과 마지막 변경일). scripts/build_area_pages.py 가 관리해요.",
  "total": 12504,
- "dated": 10806,
+ "dated": 10804,
  "pages": {
   "area/11.html": {
    "hash": "b0587daae2f8116a",
@@ -108,16 +108,16 @@
    "changed": "2026-11-20"
   },
   "area/12.html": {
-   "hash": "294344f3f24d51be",
-   "changed": "2026-11-28"
+   "hash": "c8885d5d9716a8e0",
+   "changed": "2026-11-29"
   },
   "area/12110.html": {
    "hash": "d15ae32db4e325c6",
    "changed": "2026-11-24"
   },
   "area/12130.html": {
-   "hash": "34ba522bed26e778",
-   "changed": "2026-11-20"
+   "hash": "849178bc01da7262",
+   "changed": "2026-11-29"
   },
   "area/12150.html": {
    "hash": "765d6f337fc16d59",
@@ -328,8 +328,8 @@
    "changed": "2026-11-20"
   },
   "area/28.html": {
-   "hash": "c181d8f2a0bea5f9",
-   "changed": "2026-11-27"
+   "hash": "2a3e26bc32992cc4",
+   "changed": "2026-11-29"
   },
   "area/28125.html": {
    "hash": "70f1637d5d366376",
@@ -356,8 +356,8 @@
    "changed": "2026-11-20"
   },
   "area/28245.html": {
-   "hash": "bfa52b73210336f9",
-   "changed": "2026-11-25"
+   "hash": "65e859d3fa6426c0",
+   "changed": "2026-11-29"
   },
   "area/28275.html": {
    "hash": "6b8462571a070873",
@@ -1088,8 +1088,8 @@
    "changed": "2026-11-20"
   },
   "area/index.html": {
-   "hash": "0fe4bb29fc0d59bc",
-   "changed": "2026-11-28"
+   "hash": "c950674f3b3b2401",
+   "changed": "2026-11-29"
   },
   "qna.html": {
    "hash": "d9b689b542548b3d",
