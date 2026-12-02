@@ -1,0 +1,1319 @@
+{
+ "note": "4차 재확인(2027년 1월 하순). 3차(12월) 확인 필요 88곳. why=3차 메모, tried_url=3차에서 본 주소, group=막힌 이유 묶음",
+ "batches": [
+  {
+   "batch": 1,
+   "universities": [
+    {
+     "name": "ICT폴리텍대학",
+     "kind": "전문대학",
+     "website": "www.ict.ac.kr",
+     "campuses": [
+      {
+       "id": "U:ICT폴리텍대학|경기도 광주시 순암로 16-26",
+       "campus": "본교",
+       "address": "경기도 광주시 순암로 16-26",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.ict.ac.kr/calendar/schedule",
+       "why": "학사일정 화면이 2026년 1~12월 탭만 있고 2027년으로 넘기기 안 됨(주소 year=2027도 무시). 12월 목록에 동계방학(~2027-02-28)·현장실습만, 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "건국대학교(글로컬)",
+     "kind": "대학교",
+     "website": "www.kku.ac.kr",
+     "campuses": [
+      {
+       "id": "U:건국대학교(글로컬)|충청북도 충주시 충원대로 268",
+       "campus": "분교",
+       "address": "충청북도 충주시 충원대로 268",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.kku.ac.kr/cms/FR_CON/index.do?MENU_ID=1350&SCH_GBN=SUM&SCH_YEAR=2027",
+       "why": "연간주요일정 2027년 목록에 여전히 동계방학만(1·3월 이후 '등록된 일정이 없습니다'). 2026학년도 전기 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "국제대학교",
+     "kind": "전문대학",
+     "website": "www.kookje.ac.kr",
+     "campuses": [
+      {
+       "id": "U:국제대학교|경기도 평택시 장안웃길 56",
+       "campus": "본교",
+       "address": "경기도 평택시 장안웃길 56",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.kookje.ac.kr/kor/index.php?pCode=schedule&mode=listall&y=2027&m=2&vtype=list",
+       "why": "학사일정 2027년 2월 여전히 '등록된 일정이 없습니다'(달력에 일정이 거의 안 올라오는 학교). 미게시"
+      }
+     ]
+    },
+    {
+     "name": "대구공업대학교",
+     "kind": "전문대학",
+     "website": "www.ttc.ac.kr",
+     "campuses": [
+      {
+       "id": "U:대구공업대학교|대구광역시 달서구 송현로 205",
+       "campus": "본교",
+       "address": "대구광역시 달서구 송현로 205",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.ttc.ac.kr/schedule.do",
+       "why": "학사일정 연도 선택이 2026까지만(12월 정시모집 31일~1/13까지), 2027년 1~2월·학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "대구과학대학교",
+     "kind": "전문대학",
+     "website": "www.tsu.ac.kr",
+     "campuses": [
+      {
+       "id": "U:대구과학대학교|대구광역시 북구 영송로 47",
+       "campus": "본교",
+       "address": "대구광역시 북구 영송로 47",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.tsu.ac.kr/tsumain/contents/haksaplan/20/2027",
+       "why": "학사일정 2027년 목록 그대로(1·2월은 휴·복학·등록기간만), 학사공지에도 학위수여식 안내 없음. 미게시"
+      }
+     ]
+    },
+    {
+     "name": "대동대학교",
+     "kind": "전문대학",
+     "website": "www.daedong.ac.kr",
+     "campuses": [
+      {
+       "id": "U:대동대학교|부산광역시 금정구 동부곡로27번길 88",
+       "campus": "본교",
+       "address": "부산광역시 금정구 동부곡로27번길 88",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.daedong.ac.kr/www/CMS/ScheduleMgr2/YearList.do?mCode=MN090&calendar_year=2027&calendar_month=2",
+       "why": "학사일정 2027년 2월에 설연휴·대체휴일만, 학위수여식 미게시(참고: 전년 2026.02.12(목))"
+      }
+     ]
+    },
+    {
+     "name": "대전가톨릭대학교",
+     "kind": "대학교",
+     "website": "www.dcatholic.ac.kr",
+     "campuses": [
+      {
+       "id": "U:대전가톨릭대학교|세종특별자치시 전의면 가톨릭대학로 30",
+       "campus": "본교",
+       "address": "세종특별자치시 전의면 가톨릭대학로 30",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.dcatholic.ac.kr/bbs/board.php?bo_table=schedule_affair&year=2027&month=2&sc_no=",
+       "why": "학사일정 2027년 2월 달력에 학사 행사 없음(공휴일만) → 2026학년도 학위수여식 아직 미게시"
+      }
+     ]
+    },
+    {
+     "name": "덕성여자대학교",
+     "kind": "대학교",
+     "website": "www.duksung.ac.kr",
+     "campuses": [
+      {
+       "id": "U:덕성여자대학교|서울특별시 도봉구 삼양로144길 33",
+       "campus": "본교",
+       "address": "서울특별시 도봉구 삼양로144길 33",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.duksung.ac.kr/academic/calendar.do?menuId=1116",
+       "why": "학사일정 2027년(다음년도) 2월 일정 비어 있음, 학사 공지 최근 목록에도 학위수여식 안내 없음. 미게시"
+      }
+     ]
+    },
+    {
+     "name": "동아방송예술대학교",
+     "kind": "전문대학",
+     "website": "www.dima.ac.kr",
+     "campuses": [
+      {
+       "id": "U:동아방송예술대학교|경기도 안성시 삼죽면 동아예대길 47",
+       "campus": "본교",
+       "address": "경기도 안성시 삼죽면 동아예대길 47",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.dima.ac.kr/?p=78",
+       "why": "학사일정이 여전히 2026년(1~12월)만 게시, 연도 넘김 없음. 공지사항 첫 페이지에도 학위수여식 안내 없음. 미게시"
+      }
+     ]
+    },
+    {
+     "name": "마산대학교",
+     "kind": "전문대학",
+     "website": "www.masan.ac.kr",
+     "campuses": [
+      {
+       "id": "U:마산대학교|경상남도 창원시 마산회원구 내서읍 함마대로 2640",
+       "campus": "본교",
+       "address": "경상남도 창원시 마산회원구 내서읍 함마대로 2640",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.masan.ac.kr/kor/CMS/ScheduleMgr/YearList.do?mCode=MN021&calendar_year=2027&calendar_month=2",
+       "why": "연간일정 2027년 2월에 여전히 설날만 있고 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "목포과학대학교",
+     "kind": "전문대학",
+     "website": "www.msu.ac.kr",
+     "campuses": [
+      {
+       "id": "U:목포과학대학교|전라남도 목포시 영산로 413-1",
+       "campus": "본교",
+       "address": "전라남도 목포시 영산로 413-1",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.msu.ac.kr/base/schedule/calendar?scheduleManagementNo=12&year=2027&month=2&menuLevel=2&menuNo=445",
+       "why": "학사일정 달력 2027년 2월 여전히 일정 없음, 공지사항(12/1까지)에도 학위수여식 안내 없음. 미게시"
+      }
+     ]
+    },
+    {
+     "name": "부산여자대학교",
+     "kind": "전문대학",
+     "website": "www.bwc.ac.kr",
+     "campuses": [
+      {
+       "id": "U:부산여자대학교|부산광역시 부산진구 진남로 506",
+       "campus": "본교",
+       "address": "부산광역시 부산진구 진남로 506",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.bwc.ac.kr/sch/sub04/sub0401_10.asp",
+       "why": "2026학년도 학사일정 표에서 2027년 1월·2월 칸이 여전히 비어 있음(스크린샷 확인). 미게시"
+      }
+     ]
+    },
+    {
+     "name": "부산예술대학교",
+     "kind": "전문대학",
+     "website": "www.busanarts.ac.kr",
+     "campuses": [
+      {
+       "id": "U:부산예술대학교|부산광역시 남구 못골번영로71번길 74",
+       "campus": "본교",
+       "address": "부산광역시 남구 못골번영로71번길 74",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.pia.ac.kr/page/sub04/sub0201.php?TREE_NO=1188&DEPTH=3&targetYear=2027&targetMonth=02",
+       "why": "학사일정(pia.ac.kr) 2027년 02월 일정 여전히 비어 있음, 공지사항에도 학위수여식 안내 없음. 미게시"
+      }
+     ]
+    },
+    {
+     "name": "부천대학교",
+     "kind": "전문대학",
+     "website": "www.bc.ac.kr",
+     "campuses": [
+      {
+       "id": "U:부천대학교|경기도 부천시 원미구 신흥로56번길 25",
+       "campus": "본교",
+       "address": "경기도 부천시 원미구 신흥로56번길 25",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://bc.ac.kr/bcu/academic/schedule.do",
+       "why": "학사일정 달력 2027년 1~3월 여전히 일정 없음(2026년 12월 동계 단체휴업까지만). 학사 공지 첫 페이지에도 학위수여식 안내 없음. 미게시"
+      }
+     ]
+    },
+    {
+     "name": "서울예술대학교",
+     "kind": "전문대학",
+     "website": "www.seoularts.ac.kr",
+     "campuses": [
+      {
+       "id": "U:서울예술대학교|경기도 안산시 단원구 예술대학로 171",
+       "campus": "본교",
+       "address": "경기도 안산시 단원구 예술대학로 171",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://eclass.seoularts.ac.kr/ilos/st/schedule/academic_calendar_list_form.acl",
+       "why": "e-Class 학사일정은 여전히 2026년 1~3월만(2026.02.12(목) 학위수여식=2025학년도). 홈페이지에도 2026학년도 학위수여식 안내 못 찾음"
+      }
+     ]
+    },
+    {
+     "name": "서정대학교",
+     "kind": "전문대학",
+     "website": "www.seojeong.ac.kr",
+     "campuses": [
+      {
+       "id": "U:서정대학교|경기도 양주시 은현면 서정로 27",
+       "campus": "본교",
+       "address": "경기도 양주시 은현면 서정로 27",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://seojeong.ac.kr/main/campus-life/academic-information.do?cYear=2027&month=&mode=list",
+       "why": "학사일정 2027년 목록 여전히 '등록된 일정이 없습니다'. 2026년 목록은 12월 기말평가까지만(최종수정 2026.11.25). 미게시"
+      }
+     ]
+    },
+    {
+     "name": "수원가톨릭대학교",
+     "kind": "대학교",
+     "website": "www.suwoncatholic.ac.kr",
+     "campuses": [
+      {
+       "id": "U:수원가톨릭대학교|경기도 화성시 효행구 봉담읍 왕림1길 67",
+       "campus": "본교",
+       "address": "경기도 화성시 효행구 봉담읍 왕림1길 67",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.suwoncatholic.ac.kr/page/06_haksa/pdf/schedule.pdf",
+       "why": "학사일정 PDF(브라우저 보기) 여전히 '2026년 주요 학사 일정'(~12.25)뿐, 2027년 2월 학위수여식 미게시(참고: 전년 2026.2.25(수))"
+      }
+     ]
+    },
+    {
+     "name": "수원대학교",
+     "kind": "대학교",
+     "website": "www.suwon.ac.kr",
+     "campuses": [
+      {
+       "id": "U:수원대학교|경기도 화성시 효행구 봉담읍 와우안길 17",
+       "campus": "본교",
+       "address": "경기도 화성시 효행구 봉담읍 와우안길 17",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.suwon.ac.kr/index.html?menuno=727",
+       "why": "학사일정 여전히 2027년분은 동계 계절학기(~2027.01.15)까지만, 2026학년도 학위수여식 미게시(전년 2026.02.12(목))"
+      }
+     ]
+    },
+    {
+     "name": "숙명여자대학교",
+     "kind": "대학교",
+     "website": "www.sookmyung.ac.kr",
+     "campuses": [
+      {
+       "id": "U:숙명여자대학교|서울특별시 용산구 청파로47길 90",
+       "campus": "본교",
+       "address": "서울특별시 용산구 청파로47길 90",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.sookmyung.ac.kr/kr/university-life/academic-calendar.do?mode=list&selectedYear=2027",
+       "why": "본교 학사일정 2027년 목록에 1월까지만 게시(1/28~29 2026학년도 전기 졸업심사결과 조회), 2월 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "신경주대학교",
+     "kind": "대학교",
+     "website": "sgu.ac.kr/ko/main.php",
+     "campuses": [
+      {
+       "id": "U:신경주대학교|경상북도 경주시 태종로 188",
+       "campus": "본교",
+       "address": "경상북도 경주시 태종로 188",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://sgu.ac.kr/campus-life/academic-schedule",
+       "why": "학사일정 페이지 여전히 3월 항목만, 공지사항(12/1 기준)에도 학위수여식 안내 없음 → 2026학년도 전기 일정 미게시"
+      }
+     ]
+    },
+    {
+     "name": "신한대학교",
+     "kind": "대학교",
+     "website": "www.shinhan.ac.kr/",
+     "campuses": [
+      {
+       "id": "U:신한대학교|경기도 의정부시 호암로 95",
+       "campus": "제2캠퍼",
+       "address": "경기도 의정부시 호암로 95",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.shinhan.ac.kr/kr/143/subview.do",
+       "why": "신한캘린더 2027년 일정 0건; 공지사항 '학위수여식' 검색 결과 최신이 2025학년도 후기(2026.08) 안내뿐, 2026학년도 전기 안내 미게시(보통 2월 초 공지)"
+      },
+      {
+       "id": "U:신한대학교|경기도 동두천시 벌마들로40번길 30",
+       "campus": "본교",
+       "address": "경기도 동두천시 벌마들로40번길 30",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.shinhan.ac.kr/kr/143/subview.do",
+       "why": "신한캘린더 2027년 일정 0건; 공지사항 '학위수여식' 검색 결과 최신이 2025학년도 후기(2026.08) 안내뿐, 2026학년도 전기 안내 미게시(보통 2월 초 공지)"
+      }
+     ]
+    },
+    {
+     "name": "아신대학교",
+     "kind": "대학교",
+     "website": "www.acts.ac.kr",
+     "campuses": [
+      {
+       "id": "U:아신대학교|경기도 양평군 옥천면 경강로 1276",
+       "campus": "본교",
+       "address": "경기도 양평군 옥천면 경강로 1276",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.acts.ac.kr/design/academic_calendar.asp?oa=1&left=grad1_1&thisDate=2027-02",
+       "why": "학사일정 2027년 2월 '일정이 없습니다'(1월은 성적확인만, 3월도 없음). 2026학년도 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "영남신학대학교",
+     "kind": "대학교",
+     "website": "www.ytus.ac.kr",
+     "campuses": [
+      {
+       "id": "U:영남신학대학교|경상북도 경산시 진량읍 봉회1길 26",
+       "campus": "본교",
+       "address": "경상북도 경산시 진량읍 봉회1길 26",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://ytus.ac.kr/content/155",
+       "why": "학사일정 2027년 1월은 1월 24일까지 일부 입력, 2월은 '일정이 없습니다'. 2026학년도 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "영남외국어대학",
+     "kind": "전문대학",
+     "website": "www.yflc.ac.kr",
+     "campuses": [
+      {
+       "id": "U:영남외국어대학|경상북도 경산시 남천면 남천로 780-9",
+       "campus": "본교",
+       "address": "경상북도 경산시 남천면 남천로 780-9",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "http://www.yflc.ac.kr/Board/Content.htm?CUMENUCODE=000000009239",
+       "why": "학사일정 달력은 여전히 비어 있음(로그인 메뉴 제외). 학사공지 최근 글이 2026.08.12에서 멈춤, 학위수여식 안내 없음"
+      }
+     ]
+    },
+    {
+     "name": "영산선학대학교",
+     "kind": "대학교",
+     "website": "www.youngsan.ac.kr",
+     "campuses": [
+      {
+       "id": "U:영산선학대학교|전라남도 영광군 백수읍 성지로 1357",
+       "campus": "본교",
+       "address": "전라남도 영광군 백수읍 성지로 1357",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://youngsan.ac.kr/bbs/content.php?co_id=4_1",
+       "why": "학사일정(구글 달력)이 이제 2027년 1~4월까지 채워졌으나 학위수여식·졸업 항목 없음(2.27 새도반 봉고식, 3.2 입학식 및 진급결제식만). 달력에 졸업식을 안 올리거나 다른 시기 행사일 수 있음"
+      }
+     ]
+    },
+    {
+     "name": "웅지세무대학교",
+     "kind": "전문대학",
+     "website": "www.wat.ac.kr",
+     "campuses": [
+      {
+       "id": "U:웅지세무대학교|경기도 파주시 탄현면 웅지로144번길 73",
+       "campus": "본교",
+       "address": "경기도 파주시 탄현면 웅지로144번길 73",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://wat.ac.kr/ko/academic/schedule/",
+       "why": "2026 2학기 일정은 여전히 12.31(성적공고)까지만, 2027년으로 넘기면 '등록된 일정이 없습니다'. 미게시"
+      }
+     ]
+    },
+    {
+     "name": "원광디지털대학교",
+     "kind": "대학교",
+     "website": "www.wdu.ac.kr",
+     "campuses": [
+      {
+       "id": "U:원광디지털대학교|전북특별자치도 익산시 익산대로 460",
+       "campus": "본교",
+       "address": "전북특별자치도 익산시 익산대로 460",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.wdu.ac.kr/informationD/schedule/scheduleAll.do",
+       "why": "학사일정 전체보기가 여전히 2026년 1~12월만(2026.2.21 학위 수여식=2025학년도분), 연도 바꿔 보기 없음. 2027년 2월 미게시"
+      }
+     ]
+    },
+    {
+     "name": "전주교육대학교",
+     "kind": "대학교",
+     "website": "www.jnue.kr",
+     "campuses": [
+      {
+       "id": "U:전주교육대학교|전북특별자치도 전주시 완산구 서학로 50",
+       "campus": "본교",
+       "address": "전북특별자치도 전주시 완산구 서학로 50",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.jnue.kr/portal/jnue/bbs/list.do?menuId=M0004000600000000",
+       "why": "학사일정 달력에 2026년 12월 일정은 이제 보이나 2027년 2월은 '등록된 정보가 없습니다'. 2026학년도 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "제주한라대학교",
+     "kind": "전문대학",
+     "website": "www.chu.ac.kr",
+     "campuses": [
+      {
+       "id": "U:제주한라대학교|제주특별자치도 제주시 한라대학로 38",
+       "campus": "본교",
+       "address": "제주특별자치도 제주시 한라대학로 38",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.chu.ac.kr/main/sub04/sub02.php?year=2027&month=2",
+       "why": "학사일정 달력 2027년 2월 여전히 비어 있음(이 달력은 사실상 안 쓰는 듯). 학사공지(11/30까지)에도 학위수여식 안내 없음"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "batch": 2,
+   "universities": [
+    {
+     "name": "중앙승가대학교",
+     "kind": "대학교",
+     "website": "admission.sangha.ac.kr",
+     "campuses": [
+      {
+       "id": "U:중앙승가대학교|경기도 김포시 승가로 123",
+       "campus": "본교",
+       "address": "경기도 김포시 승가로 123",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.sangha.ac.kr/SANGHA/?ACT=EDU_SCH",
+       "why": "학사일정이 여전히 2026년 1~3월(2025학년도 전기 학위수여식 2.26)만 게시, 2027년 미게시"
+      }
+     ]
+    },
+    {
+     "name": "중원대학교",
+     "kind": "대학교",
+     "website": "www.jwu.ac.kr",
+     "campuses": [
+      {
+       "id": "U:중원대학교|충청북도 괴산군 괴산읍 문무로 85",
+       "campus": "본교",
+       "address": "충청북도 괴산군 괴산읍 문무로 85",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.jwu.ac.kr/academic-affairs/academic-calendar/undergraduate-calendar",
+       "why": "학부일정 2027년 2월에 겨울방학·설날만, 학위수여식 미게시(이 달력은 졸업식을 잘 안 올림)"
+      }
+     ]
+    },
+    {
+     "name": "차의과학대학교",
+     "kind": "대학교",
+     "website": "www.cha.ac.kr",
+     "campuses": [
+      {
+       "id": "U:차의과학대학교|경기도 포천시 해룡로 120",
+       "campus": "본교",
+       "address": "경기도 포천시 해룡로 120",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.cha.ac.kr/?s=%ED%95%99%EC%9C%84%EC%88%98%EC%97%AC%EC%8B%9D",
+       "why": "학사일정 리스트는 여전히 빈 화면; 사이트 통합검색 '학위수여식' 최신 공지가 '2025학년도 학위수여식 개최 안내', 2026학년도 안내 미게시"
+      }
+     ]
+    },
+    {
+     "name": "칼빈대학교",
+     "kind": "대학교",
+     "website": "www.calvin.ac.kr",
+     "campuses": [
+      {
+       "id": "U:칼빈대학교|경기도 용인시 기흥구 마북로 184",
+       "campus": "본교",
+       "address": "경기도 용인시 기흥구 마북로 184",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "http://www.calvin.ac.kr/main/contentsInfo.do?brd_mgrno=0&menu_no=2248",
+       "why": "학사일정 이미지 그대로(2026학년도 학사일정, 2026년 1~12월분). 2027년 2월 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "한국승강기대학교",
+     "kind": "전문대학",
+     "website": "www.klc.ac.kr",
+     "campuses": [
+      {
+       "id": "U:한국승강기대학교|경상남도 거창군 거창읍 운정1길 120",
+       "campus": "본교",
+       "address": "경상남도 거창군 거창읍 운정1길 120",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://klc.ac.kr/klc/web/content.do?proFn=25100000",
+       "why": "학사안내 '2026년 2학기' 일정이 여전히 2027.01.15(휴·복학 신청)까지만, 2027년 2월 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "한국영상대학교",
+     "kind": "전문대학",
+     "website": "www.pro.ac.kr",
+     "campuses": [
+      {
+       "id": "U:한국영상대학교|세종특별자치시 장군면 대학길 300",
+       "campus": "본교",
+       "address": "세종특별자치시 장군면 대학길 300",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www2.pro.ac.kr/koreapro/sv/schdulView/schdulHagsaCalendarView.do?mi=1080",
+       "why": "학사일정 2027년 2월 선택 시 여전히 설날 연휴·대체공휴일만, 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "한국폴리텍 I 대학 서울강서캠퍼스",
+     "kind": "전문대학",
+     "website": "kangseo.kopo.ac.kr",
+     "campuses": [
+      {
+       "id": "U:한국폴리텍 I 대학 서울강서캠퍼스|서울특별시 강서구 우장산로10길 112",
+       "campus": "본교",
+       "address": "서울특별시 강서구 우장산로10길 112",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.kopo.ac.kr/kangseo/content.do?menu=274",
+       "why": "학사일정 2027년 전체 보기: 1~3월 모두 일정 없음. 미게시(다른 폴리텍 캠퍼스 다수는 2027-02-03)"
+      }
+     ]
+    },
+    {
+     "name": "한국폴리텍 III 대학 강릉캠퍼스",
+     "kind": "전문대학",
+     "website": "kopo.ac.kr/gangneung",
+     "campuses": [
+      {
+       "id": "U:한국폴리텍 III 대학 강릉캠퍼스|강원특별자치도 강릉시 남산초교길 121",
+       "campus": "본교",
+       "address": "강원특별자치도 강릉시 남산초교길 121",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.kopo.ac.kr/gangneung/content.do?menu=2680",
+       "why": "학사일정 2027년 1월은 현장실습만, 2월은 일정 없음(변화 없음). 2026학년도 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "한국폴리텍 IV 대학 청주캠퍼스",
+     "kind": "전문대학",
+     "website": "kopo.ac.kr/cheongju",
+     "campuses": [
+      {
+       "id": "U:한국폴리텍 IV 대학 청주캠퍼스|충청북도 청주시 흥덕구 산단로 54",
+       "campus": "본교",
+       "address": "충청북도 청주시 흥덕구 산단로 54",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.kopo.ac.kr/cheongju/content.do?menu=6092",
+       "why": "학사일정 2027년 전체 보기: 1월 현장실습(~01-12)까지만, 2월 이후 일정 없음. 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "한국폴리텍 V 대학 순천캠퍼스",
+     "kind": "전문대학",
+     "website": "kopo.ac.kr/suncheon",
+     "campuses": [
+      {
+       "id": "U:한국폴리텍 V 대학 순천캠퍼스|전라남도 순천시 기적의도서관1길 41",
+       "campus": "본교",
+       "address": "전라남도 순천시 기적의도서관1길 41",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.kopo.ac.kr/suncheon/content.do?menu=3563",
+       "why": "학사일정 2027년 전체 보기: 1~3월 모두 일정 없음. 미게시"
+      }
+     ]
+    },
+    {
+     "name": "한국폴리텍 V 대학 전북캠퍼스",
+     "kind": "전문대학",
+     "website": "www.kopo.ac.kr/jb/index.do",
+     "campuses": [
+      {
+       "id": "U:한국폴리텍 V 대학 전북캠퍼스|전북특별자치도 김제시 백학제길 154",
+       "campus": "본교",
+       "address": "전북특별자치도 김제시 백학제길 154",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.kopo.ac.kr/jb/content.do?menu=4444",
+       "why": "학사일정 2027년 전체 보기: 1~3월 모두 일정 없음. 미게시"
+      }
+     ]
+    },
+    {
+     "name": "한국폴리텍 VI 대학 영주캠퍼스",
+     "kind": "전문대학",
+     "website": "www.kopo.ac.kr/yeongju",
+     "campuses": [
+      {
+       "id": "U:한국폴리텍 VI 대학 영주캠퍼스|경상북도 영주시 가흥로 2",
+       "campus": "본교",
+       "address": "경상북도 영주시 가흥로 2",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.kopo.ac.kr/yeongju/content.do?menu=6210",
+       "why": "학사일정 2027년 전체 보기 그대로: 2월엔 '02-03 [공통][전문기술] 2026학년도 수료식'만(전문기술과정 수료식). 학위과정 학위수여식 표기 없음"
+      }
+     ]
+    },
+    {
+     "name": "한국폴리텍 VII 대학 진주캠퍼스",
+     "kind": "전문대학",
+     "website": "jinju.kopo.ac.kr",
+     "campuses": [
+      {
+       "id": "U:한국폴리텍 VII 대학 진주캠퍼스|경상남도 진주시 모덕로 299",
+       "campus": "본교",
+       "address": "경상남도 진주시 모덕로 299",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.kopo.ac.kr/jinju/content.do?menu=6747",
+       "why": "학사일정 2027년 전체 보기: 2월엔 여전히 '02-03 [공통]전문기술.하이테크과정 수료식('24학년도)'만, 학위과정 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "한국폴리텍 VII 대학 창원캠퍼스",
+     "kind": "전문대학",
+     "website": "changwon.kopo.ac.kr",
+     "campuses": [
+      {
+       "id": "U:한국폴리텍 VII 대학 창원캠퍼스|경상남도 창원시 성산구 외동반림로 51-88",
+       "campus": "본교",
+       "address": "경상남도 창원시 성산구 외동반림로 51-88",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.kopo.ac.kr/changwon/content.do?menu=3369",
+       "why": "학사일정 2027년 전체 보기: 1~2월엔 여전히 P-TECH 수업기간·동계방학(12-14~02-26)만, 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "한국폴리텍 특성화대학 로봇캠퍼스",
+     "kind": "전문대학",
+     "website": "www.kopo.ac.kr/robot/index.do",
+     "campuses": [
+      {
+       "id": "U:한국폴리텍 특성화대학 로봇캠퍼스|경상북도 영천시 로봇캠퍼스로 1",
+       "campus": "본교",
+       "address": "경상북도 영천시 로봇캠퍼스로 1",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.kopo.ac.kr/robot/content.do?menu=9071",
+       "why": "학사일정 2027년 전체 보기: 1~3월 모두 일정 없음. 미게시"
+      }
+     ]
+    },
+    {
+     "name": "한국폴리텍 특성화대학 반도체융합캠퍼스",
+     "kind": "전문대학",
+     "website": "www.kopo.ac.kr/semi",
+     "campuses": [
+      {
+       "id": "U:한국폴리텍 특성화대학 반도체융합캠퍼스|경기도 안성시 공도읍 송원길 41-12",
+       "campus": "본교",
+       "address": "경기도 안성시 공도읍 송원길 41-12",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.kopo.ac.kr/semi/content.do?menu=3273",
+       "why": "학사일정 달력에 2026년 12월 일정(2년제학위과정 기말시험 등)은 새로 올라왔으나 2027년 1·2월은 '등록된 일정이 없습니다'. 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "한국폴리텍 특성화대학 항공캠퍼스",
+     "kind": "전문대학",
+     "website": "www.kopo.ac.kr/kapc",
+     "campuses": [
+      {
+       "id": "U:한국폴리텍 특성화대학 항공캠퍼스|경상남도 사천시 대학길 46",
+       "campus": "본교",
+       "address": "경상남도 사천시 대학길 46",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.kopo.ac.kr/kapc/content.do?menu=3799",
+       "why": "학사일정 2027년 2월 달력으로 넘겨 봄: 동계방학(12-14~02-28)만 있고 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "한림성심대학교",
+     "kind": "전문대학",
+     "website": "www.hsc.ac.kr",
+     "campuses": [
+      {
+       "id": "U:한림성심대학교|강원특별자치도 춘천시 동면 장학길 48",
+       "campus": "본교",
+       "address": "강원특별자치도 춘천시 동면 장학길 48",
+       "group": "2026학년도 일정이 아직 안 올라옴",
+       "tried_url": "https://www.hsc.ac.kr/site/hsc/schedule.do?key=97&syear=2027&smonth=2&code=hsc",
+       "why": "학사일정 2027년 1·2월 '일정이 존재하지 않습니다'(12월엔 동계방학 2026-12-18~2027-02-28만). 2026학년도 학위수여식 미게시"
+      }
+     ]
+    },
+    {
+     "name": "강원관광대학교",
+     "kind": "전문대학",
+     "website": "www.kt.ac.kr",
+     "campuses": [
+      {
+       "id": "U:강원관광대학교|강원특별자치도 태백시 대학길 97",
+       "campus": "본교",
+       "address": "강원특별자치도 태백시 대학길 97",
+       "group": "폐교·통합·운영 여부 / 공식 사이트 없음",
+       "tried_url": "https://main.kt.ac.kr/kt2012/graduate/schedule.asp",
+       "why": "12월에도 사이트 열기 실패(main.kt.ac.kr, www.kt.ac.kr 모두 접속 안 됨). 폐교·사이트 이전 여부 사람 확인 필요"
+      }
+     ]
+    },
+    {
+     "name": "광주가톨릭대학교",
+     "kind": "대학교",
+     "website": "www.gjc.ac.kr",
+     "campuses": [
+      {
+       "id": "U:광주가톨릭대학교|전라남도 나주시 남평읍 중남길 12-25",
+       "campus": "본교",
+       "address": "전라남도 나주시 남평읍 중남길 12-25",
+       "group": "폐교·통합·운영 여부 / 공식 사이트 없음",
+       "tried_url": "https://www.gjc.ac.kr/sub/5101",
+       "why": "사이트에 학사일정 페이지 없음(학사정보 메뉴 재확인), 공지사항도 드물게 올라오고 학위수여식 안내 없음(최근 글 2025 입학미사). 신학교 특성상 공개 일정 없을 수 있음"
+      }
+     ]
+    },
+    {
+     "name": "구세군사관학교",
+     "kind": "전문대학",
+     "website": "",
+     "campuses": [
+      {
+       "id": "U:구세군사관학교|경기도 과천시 관악산길 216",
+       "campus": "본교",
+       "address": "경기도 과천시 관악산길 216",
+       "group": "폐교·통합·운영 여부 / 공식 사이트 없음",
+       "tried_url": "",
+       "why": "공식 웹사이트 주소 정보 없음(추측 주소 kosa.ac.kr 열리지 않음); 사관학교 특성상 공개 학사일정 없을 수 있음 → 사람 확인"
+      }
+     ]
+    },
+    {
+     "name": "대구미래대학교",
+     "kind": "전문대학",
+     "website": "",
+     "campuses": [
+      {
+       "id": "U:대구미래대학교|경상북도 경산시 미래로 114",
+       "campus": "본교",
+       "address": "경상북도 경산시 미래로 114",
+       "group": "폐교·통합·운영 여부 / 공식 사이트 없음",
+       "tried_url": "",
+       "why": "홈페이지 정보 없음, 2018년 폐교로 알려짐(공식 근거 미확인) → 해당 없음 여부 사람 확인(이번 회차 추가 조사 없음)"
+      }
+     ]
+    },
+    {
+     "name": "동우대학",
+     "kind": "전문대학",
+     "website": "",
+     "campuses": [
+      {
+       "id": "U:동우대학|강원특별자치도 속초시 도리원길 5",
+       "campus": "본교",
+       "address": "강원특별자치도 속초시 도리원길 5",
+       "group": "폐교·통합·운영 여부 / 공식 사이트 없음",
+       "tried_url": "https://www.kduniv.ac.kr/kor/CMS/HistoryMgr/list.do?mCode=MN202",
+       "why": "동우대학은 경동대학교로 통합된 것으로 알려짐; 경동대 연혁 페이지 첫 화면에서 '동우' 문구는 못 찾음 → 해당 없음 여부 사람 확인(경동대 설악/메디컬 캠퍼스 날짜는 2차에서 확인됨)"
+      }
+     ]
+    },
+    {
+     "name": "서라벌대학교",
+     "kind": "전문대학",
+     "website": "",
+     "campuses": [
+      {
+       "id": "U:서라벌대학교|경상북도 경주시 태종로 478-20",
+       "campus": "본교",
+       "address": "경상북도 경주시 태종로 478-20",
+       "group": "폐교·통합·운영 여부 / 공식 사이트 없음",
+       "tried_url": "",
+       "why": "웹사이트 정보 없음, 폐교로 알려짐(공식 근거 미확인) → 해당 없음 여부 사람 확인(이번 회차 추가 조사 없음)"
+      }
+     ]
+    },
+    {
+     "name": "성심외국어대학",
+     "kind": "전문대학",
+     "website": "www.sungsim.ac.kr",
+     "campuses": [
+      {
+       "id": "U:성심외국어대학|부산광역시 해운대구 반송순환로 142",
+       "campus": "본교",
+       "address": "부산광역시 해운대구 반송순환로 142",
+       "group": "폐교·통합·운영 여부 / 공식 사이트 없음",
+       "tried_url": "http://www.sungsim.ac.kr/",
+       "why": "홈페이지는 여전히 공지사항(같은 첫 화면으로 돌아옴)·학사정보시스템(로그인, ysu 도메인)·영산대학교 바로가기 링크뿐, 학사일정·학위수여식 정보 없음. 운영 상태(영산대 연계·폐교 여부) 확인 필요"
+      }
+     ]
+    },
+    {
+     "name": "신흥대학교",
+     "kind": "전문대학",
+     "website": "",
+     "campuses": [
+      {
+       "id": "U:신흥대학교|경기도 의정부시 호암로 95",
+       "campus": "본교",
+       "address": "경기도 의정부시 호암로 95",
+       "group": "폐교·통합·운영 여부 / 공식 사이트 없음",
+       "tried_url": "https://www.shinhan.ac.kr/kr/143/subview.do",
+       "why": "신흥대학교는 신한대학교로 통합(학교명 확인 필요). 신한대 캘린더 2027년 화면에 학위수여식 아직 없음(2026년엔 2025학년도 후기만)"
+      }
+     ]
+    },
+    {
+     "name": "원광보건대학교",
+     "kind": "전문대학",
+     "website": "www.wu.ac.kr",
+     "campuses": [
+      {
+       "id": "U:원광보건대학교|전북특별자치도 익산시 익산대로 514",
+       "campus": "본교",
+       "address": "전북특별자치도 익산시 익산대로 514",
+       "group": "폐교·통합·운영 여부 / 공식 사이트 없음",
+       "tried_url": "https://www.wu.ac.kr/wu/1876/subview.do",
+       "why": "학사일정표 2026학년도(2026.02~2027.02) 칸이 여전히 전부 비어 있음. 사이트 하단 주소·연락처가 원광대학교(wku.ac.kr)로 표기돼 원광대 통합 여부와 원광대 학위수여식 날짜 확인 필요"
+      }
+     ]
+    },
+    {
+     "name": "정석대학",
+     "kind": "대학교",
+     "website": "",
+     "campuses": [
+      {
+       "id": "U:정석대학|서울특별시 강서구 오정로 576",
+       "campus": "본교",
+       "address": "서울특별시 강서구 오정로 576",
+       "group": "폐교·통합·운영 여부 / 공식 사이트 없음",
+       "tried_url": "",
+       "why": "사내대학(한진), 대학 목록에 공식 사이트 주소 없음; jungseok.ac.kr 접속 실패. 공개 학사일정 없어 회사 쪽 문의 필요"
+      }
+     ]
+    },
+    {
+     "name": "태재대학교",
+     "kind": "대학교",
+     "website": "www.taejae.ac.kr",
+     "campuses": [
+      {
+       "id": "U:태재대학교|서울특별시 종로구 창덕궁5길 22-8",
+       "campus": "본교",
+       "address": "서울특별시 종로구 창덕궁5길 22-8",
+       "group": "폐교·통합·운영 여부 / 공식 사이트 없음",
+       "tried_url": "https://taejae.ac.kr/notices",
+       "why": "홈페이지 메뉴·공지에 학사력/학위수여식 안내 없음(2026 Spring 학사력 미게시). 2023년 개교라 2027년 2월 첫 졸업 여부도 확인 필요"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "batch": 3,
+   "universities": [
+    {
+     "name": "한국폴리텍 II 대학 화성캠퍼스",
+     "kind": "전문대학",
+     "website": "www.kopo.ac.kr/hwaseong",
+     "campuses": [
+      {
+       "id": "U:한국폴리텍 II 대학 화성캠퍼스|경기도 화성시 만세구 팔탄면 제암고주로 108",
+       "campus": "본교",
+       "address": "경기도 화성시 만세구 팔탄면 제암고주로 108",
+       "group": "폐교·통합·운영 여부 / 공식 사이트 없음",
+       "tried_url": "https://www.kopo.ac.kr/hwaseong/content.do?menu=7044",
+       "why": "학사일정 페이지는 첨부 문서뿐이고 그대로(UPDATE 2026-07-13). 입학 공지도 전문기술·직업교육과정 위주, 학위과정 학위수여식 정보 없음(학위과정 운영 여부도 확인 필요)"
+      }
+     ]
+    },
+    {
+     "name": "대구보건대학교",
+     "kind": "전문대학",
+     "website": "www.dhc.ac.kr",
+     "campuses": [
+      {
+       "id": "U:대구보건대학교|대구광역시 북구 영송로 15",
+       "campus": "본교",
+       "address": "대구광역시 북구 영송로 15",
+       "group": "사이트가 안 열림",
+       "tried_url": "https://www.dhc.ac.kr/dhc/info/info02.jsp",
+       "why": "이번엔 내장 브라우저에서 사이트가 안 열림(인증서 오류 ERR_CERT_AUTHORITY_INVALID, 첫 화면도 같음). 지난번엔 2026년 일정만 게시였음"
+      }
+     ]
+    },
+    {
+     "name": "전남도립대학교",
+     "kind": "전문대학",
+     "website": "www.dorip.ac.kr",
+     "campuses": [
+      {
+       "id": "U:전남도립대학교|전라남도 담양군 담양읍 죽녹원로 152",
+       "campus": "본교",
+       "address": "전라남도 담양군 담양읍 죽녹원로 152",
+       "group": "사이트가 안 열림",
+       "tried_url": "https://dorm.dorip.ac.kr/rep/collegelife/academic/schedule.do",
+       "why": "이번에도 내장 브라우저에서 dorm.dorip.ac.kr·www.dorip.ac.kr 모두 열리지 않음(navigation denied or failed)"
+      }
+     ]
+    },
+    {
+     "name": "국립한국해양대학교",
+     "kind": "대학교",
+     "website": "www.kmou.ac.kr",
+     "campuses": [
+      {
+       "id": "U:국립한국해양대학교|부산광역시 영도구 태종로 727",
+       "campus": "본교",
+       "address": "부산광역시 영도구 태종로 727",
+       "group": "일정이 내려받기 파일로만 있음(규칙상 안 열어 봄)",
+       "tried_url": "https://www.kmou.ac.kr/onestop/cm/cntnts/cntntsView.do?mi=74&cntntsId=1755",
+       "why": "학사일정은 여전히 '2026학년도 학사일정표' 내려받기 파일로만 제공(내려받기 금지로 미열람). 학사공지 최근 목록에 학위수여식 안내 없음"
+      }
+     ]
+    },
+    {
+     "name": "서울장신대학교",
+     "kind": "대학교",
+     "website": "www.sjs.ac.kr",
+     "campuses": [
+      {
+       "id": "U:서울장신대학교|경기도 광주시 경안로 145",
+       "campus": "본교",
+       "address": "경기도 광주시 경안로 145",
+       "group": "일정이 내려받기 파일로만 있음(규칙상 안 열어 봄)",
+       "tried_url": "https://www.sjs.ac.kr/ht_ml/w_03ed/3200.php?year=2027",
+       "why": "학사일정 2027년 2월 '등록된 일정이 없습니다'. 페이지의 '2026학년도 학사일정표' 이미지(다운로드 링크, 2026.1.8 게시)는 내려받기라 열지 않음 → 사람이 이미지에서 2027년 2월 확인 필요"
+      }
+     ]
+    },
+    {
+     "name": "제주국제대학교",
+     "kind": "대학교",
+     "website": "www.jeju.ac.kr",
+     "campuses": [
+      {
+       "id": "U:제주국제대학교|제주특별자치도 제주시 516로 2870",
+       "campus": "본교",
+       "address": "제주특별자치도 제주시 516로 2870",
+       "group": "일정이 내려받기 파일로만 있음(규칙상 안 열어 봄)",
+       "tried_url": "https://www.jeju.ac.kr/life/bachelor/schedule.htm",
+       "why": "학사일정 게시판에 새 글 없음(최신 2026.04 변경 안내). 2026학년도 학사일정은 첨부 PDF 내려받기로만 제공되어 미열람(내려받기 금지). 사람이 PDF 확인 필요"
+      }
+     ]
+    },
+    {
+     "name": "포항대학교",
+     "kind": "전문대학",
+     "website": "www.pohang.ac.kr",
+     "campuses": [
+      {
+       "id": "U:포항대학교|경상북도 포항시 북구 흥해읍 포항대학로 7",
+       "campus": "본교",
+       "address": "경상북도 포항시 북구 흥해읍 포항대학로 7",
+       "group": "일정이 내려받기 파일로만 있음(규칙상 안 열어 봄)",
+       "tried_url": "https://www.pohang.ac.kr/main/module/schedule/index.do?nav_code=mai1758228694",
+       "why": "학사력 달력 2027년 1~3월 여전히 '등록된 일정이 없습니다'. 미게시(학사일정 공지 첨부 PDF는 다운로드 방식이라 열지 않음)"
+      }
+     ]
+    },
+    {
+     "name": "한국성서대학교",
+     "kind": "대학교",
+     "website": "www.bible.ac.kr",
+     "campuses": [
+      {
+       "id": "U:한국성서대학교|서울특별시 노원구 동일로214길 32",
+       "campus": "본교",
+       "address": "서울특별시 노원구 동일로214길 32",
+       "group": "일정이 내려받기 파일로만 있음(규칙상 안 열어 봄)",
+       "tried_url": "https://www.bible.ac.kr/ko/life/haksa_schedule/view/57974?p=1",
+       "why": "학사일정 게시판에 '2026학년도 학사일정 안내'(2026-01-28) 글이 보이나 본문 없이 첨부 PDF(내려받기)뿐이라 내려받기 금지 규칙으로 미열람. 사람이 PDF 확인 필요"
+      }
+     ]
+    },
+    {
+     "name": "동아대학교",
+     "kind": "대학교",
+     "website": "www.donga.ac.kr",
+     "campuses": [
+      {
+       "id": "U:동아대학교|부산광역시 사하구 낙동대로550번길 37",
+       "campus": "본교",
+       "address": "부산광역시 사하구 낙동대로550번길 37",
+       "group": "날짜가 기간으로만 나옴(단과대·학과별)",
+       "tried_url": "https://www.donga.ac.kr/community/academic-calendar",
+       "why": "학사일정엔 기간(2.22~2.26)만. 학사공지 '학위수여식' 검색 최신이 '2024학년도 학위수여식 일정 안내', 2026학년도 단과대별 일정 공지 아직 없음"
+      }
+     ]
+    },
+    {
+     "name": "중앙대학교",
+     "kind": "대학교",
+     "website": "www.cau.ac.kr",
+     "campuses": [
+      {
+       "id": "U:중앙대학교|경기도 안성시 대덕면 서동대로 4726",
+       "campus": "제2캠퍼",
+       "address": "경기도 안성시 대덕면 서동대로 4726",
+       "group": "날짜가 기간으로만 나옴(단과대·학과별)",
+       "tried_url": "https://www.cau.ac.kr/cms/FR_CON/index.do?MENU_ID=100",
+       "why": "학사일정은 기간(2.15~2.19)만; CAU Notice '학위수여식' 검색 시 '2027년 2월 대학별 학위수여식 일정' 공지 아직 없음(작년엔 2026.01.20 게시). 1월 하순 재확인 필요"
+      },
+      {
+       "id": "U:중앙대학교|서울특별시 동작구 흑석로 84",
+       "campus": "본교",
+       "address": "서울특별시 동작구 흑석로 84",
+       "group": "날짜가 기간으로만 나옴(단과대·학과별)",
+       "tried_url": "https://www.cau.ac.kr/cms/FR_CON/index.do?MENU_ID=100",
+       "why": "학사일정은 기간(2.15~2.19)만; CAU Notice '학위수여식' 검색 시 '2027년 2월 대학별 학위수여식 일정' 공지 아직 없음(작년엔 2026.01.20 게시). 1월 하순 재확인 필요"
+      }
+     ]
+    },
+    {
+     "name": "한양여자대학교",
+     "kind": "전문대학",
+     "website": "www.hywoman.ac.kr",
+     "campuses": [
+      {
+       "id": "U:한양여자대학교|서울특별시 성동구 살곶이길 200",
+       "campus": "본교",
+       "address": "서울특별시 성동구 살곶이길 200",
+       "group": "날짜가 기간으로만 나옴(단과대·학과별)",
+       "tried_url": "https://www.hywoman.ac.kr/ko/cms/FrCon/index.do?MENU_ID=570",
+       "why": "학사일정 2027년 화면에 여전히 학위수여식이 기간(2.11~2.17)으로만 표기, 학과별 분산 가능. 대학공지 게시판은 내장 브라우저에서 목록이 안 떠서 학위수여식 안내 공지 확인 못 함"
+      }
+     ]
+    },
+    {
+     "name": "건양대학교",
+     "kind": "대학교",
+     "website": "www.konyang.ac.kr",
+     "campuses": [
+      {
+       "id": "U:건양대학교|대전광역시 서구 관저동로 158",
+       "campus": "제2캠퍼",
+       "address": "대전광역시 서구 관저동로 158",
+       "group": "졸업일·학위수여일만 있고 식 날짜가 아님(또는 애매)",
+       "tried_url": "https://www.konyang.ac.kr/prog/schedule/kor/sub06_01_01_01/3/haksa.do",
+       "why": "학사일정엔 여전히 '학위수여일' 2027.2.11(목)만. 공지사항 '학위수여식' 검색 시 2026학년도(제33회) 개최 안내 아직 없음(작년 안내는 2026.01.26 게시). 1월 말 재확인"
+      },
+      {
+       "id": "U:건양대학교|충청남도 논산시 대학로 121",
+       "campus": "본교",
+       "address": "충청남도 논산시 대학로 121",
+       "group": "졸업일·학위수여일만 있고 식 날짜가 아님(또는 애매)",
+       "tried_url": "https://www.konyang.ac.kr/prog/schedule/kor/sub06_01_01_01/3/haksa.do",
+       "why": "학사일정엔 여전히 '학위수여일' 2027.2.11(목)만. 공지사항 '학위수여식' 검색 시 2026학년도(제33회) 개최 안내 아직 없음(작년 안내는 2026.01.26 게시). 1월 말 재확인"
+      }
+     ]
+    },
+    {
+     "name": "국제사이버대학교",
+     "kind": "대학교",
+     "website": "www.gjcu.ac.kr",
+     "campuses": [
+      {
+       "id": "U:국제사이버대학교|경기도 수원시 팔달구 경수대로 490",
+       "campus": "본교",
+       "address": "경기도 수원시 팔달구 경수대로 490",
+       "group": "졸업일·학위수여일만 있고 식 날짜가 아님(또는 애매)",
+       "tried_url": "https://www.gjcu.ac.kr/04_haksa/index?pageNum=1&subNum=1",
+       "why": "2026학년도 학사일정은 겨울계절학기까지, 2027년 2월 전기 학위수여 예정일 미게시; 표기도 '학위수여 예정일'(행사 아님)"
+      }
+     ]
+    },
+    {
+     "name": "대구대학교",
+     "kind": "대학교",
+     "website": "www.daegu.ac.kr",
+     "campuses": [
+      {
+       "id": "U:대구대학교|경상북도 경산시 진량읍 대구대로 201",
+       "campus": "본교",
+       "address": "경상북도 경산시 진량읍 대구대로 201",
+       "group": "졸업일·학위수여일만 있고 식 날짜가 아님(또는 애매)",
+       "tried_url": "https://www.daegu.ac.kr/schedule/detail?schedule_info_seq=1",
+       "why": "학사일정엔 학위수여일 2027-02-19(금)만; 학사공지에 2026학년도 전기 학위수여식 안내 아직 없음(최근 글은 2025학년도). 참고 날짜 20270219"
+      }
+     ]
+    },
+    {
+     "name": "대신대학교",
+     "kind": "대학교",
+     "website": "www.daeshin.ac.kr",
+     "campuses": [
+      {
+       "id": "U:대신대학교|경상북도 경산시 경청로222길 33",
+       "campus": "본교",
+       "address": "경상북도 경산시 경청로222길 33",
+       "group": "졸업일·학위수여일만 있고 식 날짜가 아님(또는 애매)",
+       "tried_url": "https://www.daeshin.ac.kr/html/03_edu/01_7.php?txtYear=2027&txtMonth=02&txtDay=01",
+       "why": "2027년 2월 달력의 학위수여식 항목이 1차(2.4 목)에서 2.1(월)로 바뀜, 행사명은 여전히 '2025학년도'로 표기(학년도 오기로 보임). 날짜가 수정 중일 수 있어 공지로 재확인 필요"
+      }
+     ]
+    },
+    {
+     "name": "동원과학기술대학교",
+     "kind": "전문대학",
+     "website": "www.dist.ac.kr",
+     "campuses": [
+      {
+       "id": "U:동원과학기술대학교|경상남도 양산시 명곡로 321",
+       "campus": "본교",
+       "address": "경상남도 양산시 명곡로 321",
+       "group": "졸업일·학위수여일만 있고 식 날짜가 아님(또는 애매)",
+       "tried_url": "https://dist.ac.kr/kor/CMS/Academic/Interlock/Schedule/yearList.do?mCode=MN054&year=2026",
+       "why": "학사일정엔 '01-29, 2학기 졸업일자'(행사일 아님)만; 학사공지 '학위수여식' 검색 결과 없음 → 행사 날짜 미확인"
+      }
+     ]
+    },
+    {
+     "name": "선문대학교",
+     "kind": "대학교",
+     "website": "www.sunmoon.ac.kr",
+     "campuses": [
+      {
+       "id": "U:선문대학교|충청남도 아산시 탕정면 선문로221번길 70",
+       "campus": "본교",
+       "address": "충청남도 아산시 탕정면 선문로221번길 70",
+       "group": "졸업일·학위수여일만 있고 식 날짜가 아님(또는 애매)",
+       "tried_url": "https://lily.sunmoon.ac.kr/Page2/Story/Notice.aspx",
+       "why": "캘린더엔 '2026-전기 졸업일 02.18(목)'만(1차). 공지사항 '학위수여식' 검색 최신이 2025학년도 후기(2026.08) 안내, 2026학년도 전기 안내 미게시(작년은 1월 중순 게시). 1월 재확인"
+      }
+     ]
+    },
+    {
+     "name": "성운대학교",
+     "kind": "전문대학",
+     "website": "www.sw.ac.kr",
+     "campuses": [
+      {
+       "id": "U:성운대학교|경상북도 영천시 신녕면 대학길 105",
+       "campus": "본교",
+       "address": "경상북도 영천시 신녕면 대학길 105",
+       "group": "졸업일·학위수여일만 있고 식 날짜가 아님(또는 애매)",
+       "tried_url": "https://sw.ac.kr/sw/academic/schedule.do?mode=list&siteId=sw&selectedYear=2026",
+       "why": "학사일정 표 그대로: 2027년 2월은 '13(토) 졸업일자(졸업학년도)'만, 학위수여 행사 줄 없음(8월은 '22(토) 학위수여'와 졸업일자가 같은 날 따로 있음). 공지사항에도 학위수여식 안내 없음"
+      }
+     ]
+    },
+    {
+     "name": "한국관광대학교",
+     "kind": "전문대학",
+     "website": "www.ktc.ac.kr",
+     "campuses": [
+      {
+       "id": "U:한국관광대학교|경기도 이천시 신둔면 이장로311번길 197-73",
+       "campus": "본교",
+       "address": "경기도 이천시 신둔면 이장로311번길 197-73",
+       "group": "졸업일·학위수여일만 있고 식 날짜가 아님(또는 애매)",
+       "tried_url": "http://www.ktc.ac.kr/board/board007",
+       "why": "학사공지 목록(11/27까지)에 학위수여식 안내 글 아직 없음. 학사일정(/schedule)에도 학위수여식 표기 없음. 여전히 '2027년 전기 졸업 2027.02.11(목)'(졸업일)만 있어 행사일 확인 필요"
+      }
+     ]
+    },
+    {
+     "name": "한국열린사이버대학교",
+     "kind": "대학교",
+     "website": "www.ocu.ac.kr",
+     "campuses": [
+      {
+       "id": "U:한국열린사이버대학교|서울특별시 중랑구 망우로 353, C동 9층",
+       "campus": "본교",
+       "address": "서울특별시 중랑구 망우로 353, C동 9층",
+       "group": "졸업일·학위수여일만 있고 식 날짜가 아님(또는 애매)",
+       "tried_url": "https://www.ocu.ac.kr/Haksa.do?cmd=viewHaksaSchedule",
+       "why": "학사일정엔 '학위수여 인정일' 2027.2.20(토)만. 공지사항 '학위수여식' 검색 최신이 2025학년도(2026.02) 안내, 2026학년도 개최 안내 미게시(작년은 1~2월 게시)"
+      }
+     ]
+    },
+    {
+     "name": "한남대학교",
+     "kind": "대학교",
+     "website": "www.hannam.ac.kr",
+     "campuses": [
+      {
+       "id": "U:한남대학교|대전광역시 대덕구 한남로 70",
+       "campus": "본교",
+       "address": "대전광역시 대덕구 한남로 70",
+       "group": "졸업일·학위수여일만 있고 식 날짜가 아님(또는 애매)",
+       "tried_url": "https://www.hannam.ac.kr/kor/guide/guide_01_1_2.html",
+       "why": "학사일정엔 여전히 '학위수여' 2027.2.12(금)만. 학사공지 '학위수여식' 제목 검색 최신이 2022학년도(2023.02) 안내, 2026학년도 학위수여식 안내 공지 없음"
+      }
+     ]
+    },
+    {
+     "name": "감리교신학대학교",
+     "kind": "대학교",
+     "website": "www.mtu.ac.kr",
+     "campuses": [
+      {
+       "id": "U:감리교신학대학교|서울특별시 서대문구 독립문로 56",
+       "campus": "본교",
+       "address": "서울특별시 서대문구 독립문로 56",
+       "group": "캠퍼스·학부가 같은 날 하는지 미확인",
+       "tried_url": "https://www.mtu.ac.kr/mtu/calendar/list.do?mId=116&year=2027&month=1",
+       "why": "학사일정 2027년 2월은 여전히 [대학원] 항목만(2.11 목), 학부 일정 미입력. 학부 공통(합동) 여부 확인 필요"
+      }
+     ]
+    },
+    {
+     "name": "국립창원대학교(거창캠퍼스)",
+     "kind": "대학교",
+     "website": "www.changwon.ac.kr",
+     "campuses": [
+      {
+       "id": "U:국립창원대학교(거창캠퍼스)|경상남도 거창군 거창읍 거창대학로 72",
+       "campus": "제2캠퍼",
+       "address": "경상남도 거창군 거창읍 거창대학로 72",
+       "group": "캠퍼스·학부가 같은 날 하는지 미확인",
+       "tried_url": "https://www.changwon.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=10980",
+       "why": "통합 학사일정엔 2027.2.19(금) 학위수여식(1차 확인)이나 캠퍼스 구분 없음; 학사 공지사항에 2026학년도 학위수여식 안내 아직 없어 이 캠퍼스(옛 도립대) 같은 날 행사 여부 미확인"
+      }
+     ]
+    },
+    {
+     "name": "국립창원대학교(남해캠퍼스)",
+     "kind": "대학교",
+     "website": "www.changwon.ac.kr",
+     "campuses": [
+      {
+       "id": "U:국립창원대학교(남해캠퍼스)|경상남도 남해군 남해읍 화전로78번길 30",
+       "campus": "제3캠퍼",
+       "address": "경상남도 남해군 남해읍 화전로78번길 30",
+       "group": "캠퍼스·학부가 같은 날 하는지 미확인",
+       "tried_url": "https://www.changwon.ac.kr/haksa/sv/schdulView/schdulCalendarView.do?mi=10980",
+       "why": "통합 학사일정엔 2027.2.19(금) 학위수여식(1차 확인)이나 캠퍼스 구분 없음; 학사 공지사항에 2026학년도 학위수여식 안내 아직 없어 이 캠퍼스(옛 도립대) 같은 날 행사 여부 미확인"
+      }
+     ]
+    },
+    {
+     "name": "인제대학교",
+     "kind": "대학교",
+     "website": "www.inje.ac.kr",
+     "campuses": [
+      {
+       "id": "U:인제대학교|부산광역시 부산진구 복지로 75",
+       "campus": "제2캠퍼",
+       "address": "부산광역시 부산진구 복지로 75",
+       "group": "캠퍼스·학부가 같은 날 하는지 미확인",
+       "tried_url": "https://www.inje.ac.kr/kor/setRoute/B_Page.asp?pCode=IF010010000&varCat=&setYear=2027&viewType=vy&setMonth=1",
+       "why": "학부 학사일정엔 2027.2.19(금, 요일 일치)이나 캠퍼스 구분 없음. 부산캠퍼스(백병원 내, 의과대 등) 별도 행사 여부 공지 못 찾음. 같은 날로 볼지 사람 확인"
+      }
+     ]
+    },
+    {
+     "name": "인천가톨릭대학교",
+     "kind": "대학교",
+     "website": "www.iccu.ac.kr",
+     "campuses": [
+      {
+       "id": "U:인천가톨릭대학교|인천광역시 강화군 양도면 고려왕릉로 53-1",
+       "campus": "본교",
+       "address": "인천광역시 강화군 양도면 고려왕릉로 53-1",
+       "group": "캠퍼스·학부가 같은 날 하는지 미확인",
+       "tried_url": "https://shin.iccu.ac.kr/menu_03/menu03_02.php",
+       "why": "강화 신학대학 학사일정표는 아직 2025학년도 전기(2026.2.20)까지만; 대학 본부(송도) 학사일정엔 2027-02-19(금) 2026학년도 전기 학위수여식 → 신학대학도 같은 날인지 확인 필요(참고 20270219)"
+      }
+     ]
+    },
+    {
+     "name": "홍익대학교",
+     "kind": "대학교",
+     "website": "www.hongik.ac.kr",
+     "campuses": [
+      {
+       "id": "U:홍익대학교|세종특별자치시 조치원읍 세종로 2639",
+       "campus": "제2캠퍼",
+       "address": "세종특별자치시 조치원읍 세종로 2639",
+       "group": "캠퍼스·학부가 같은 날 하는지 미확인",
+       "tried_url": "https://www.hongik.ac.kr/kr/education/academic-schedule001.do",
+       "why": "통합 학사일정엔 2027-02-22(월) 하나, 캠퍼스 구분 없음. 대학공지 '학위수여식' 검색 최신이 2025학년도 안내(작년 2026.01.19 게시), 제77회 참석 안내 아직 없어 세종캠퍼스 별도 여부 미확인. 1월 하순 재확인"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
