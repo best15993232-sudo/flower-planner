@@ -1,7 +1,7 @@
 {
  "about": "지역 페이지 기록(내용 지문과 마지막 변경일). scripts/build_area_pages.py 가 관리해요.",
  "total": 12507,
- "dated": 10839,
+ "dated": 10838,
  "pages": {
   "area/11.html": {
    "hash": "a58a5531bc45d311",
@@ -328,8 +328,8 @@
    "changed": "2026-11-20"
   },
   "area/28.html": {
-   "hash": "ae4a301ef252bbeb",
-   "changed": "2026-12-05"
+   "hash": "3c66a81e0e40b5e8",
+   "changed": "2026-12-06"
   },
   "area/28125.html": {
    "hash": "70f1637d5d366376",
@@ -372,8 +372,8 @@
    "changed": "2026-11-20"
   },
   "area/28720.html": {
-   "hash": "a5903886bb36f90a",
-   "changed": "2026-11-20"
+   "hash": "7f8335cf78ba415d",
+   "changed": "2026-12-06"
   },
   "area/30.html": {
    "hash": "7f0350ef5c4d6a4b",
@@ -424,8 +424,8 @@
    "changed": "2026-12-05"
   },
   "area/36110.html": {
-   "hash": "ac6c680af8903eb5",
-   "changed": "2026-11-20"
+   "hash": "4b2b2cb2da8125ec",
+   "changed": "2026-12-06"
   },
   "area/41.html": {
    "hash": "f1f4f639793c9a04",
@@ -620,8 +620,8 @@
    "changed": "2026-11-27"
   },
   "area/43.html": {
-   "hash": "7a3925029bf6eedd",
-   "changed": "2026-12-05"
+   "hash": "32967092d915bf36",
+   "changed": "2026-12-06"
   },
   "area/43111.html": {
    "hash": "803fbb41e6043b94",
@@ -672,8 +672,8 @@
    "changed": "2026-11-20"
   },
   "area/43770.html": {
-   "hash": "ebfabe7f333a6ada",
-   "changed": "2026-11-20"
+   "hash": "796fb9a181ac9cf1",
+   "changed": "2026-12-06"
   },
   "area/43800.html": {
    "hash": "39c216cc29497c13",
@@ -748,12 +748,12 @@
    "changed": "2026-12-03"
   },
   "area/47.html": {
-   "hash": "c0e5fdeea2746c9b",
-   "changed": "2026-12-05"
+   "hash": "74ce36aa63bb5280",
+   "changed": "2026-12-06"
   },
   "area/47111.html": {
-   "hash": "911dd324d9ec251b",
-   "changed": "2026-11-20"
+   "hash": "199454676d0ff3de",
+   "changed": "2026-12-06"
   },
   "area/47113.html": {
    "hash": "860be5f88ca6c983",
@@ -880,8 +880,8 @@
    "changed": "2026-11-24"
   },
   "area/48250.html": {
-   "hash": "33f68d9c0aff9d76",
-   "changed": "2026-11-20"
+   "hash": "2674767c68ec058b",
+   "changed": "2026-12-06"
   },
   "area/48270.html": {
    "hash": "43871307c169afd1",
@@ -1088,8 +1088,8 @@
    "changed": "2026-11-20"
   },
   "area/index.html": {
-   "hash": "5ae5b4d7fb0aa87a",
-   "changed": "2026-12-05"
+   "hash": "3dc41e6f2e21601b",
+   "changed": "2026-12-06"
   },
   "qna.html": {
    "hash": "d9b689b542548b3d",
