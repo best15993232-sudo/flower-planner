@@ -1,7 +1,7 @@
 {
  "about": "지역 페이지 기록(내용 지문과 마지막 변경일). scripts/build_area_pages.py 가 관리해요.",
  "total": 12507,
- "dated": 10841,
+ "dated": 10847,
  "pages": {
   "area/11.html": {
    "hash": "927c941652f84073",
@@ -108,8 +108,8 @@
    "changed": "2026-11-20"
   },
   "area/12.html": {
-   "hash": "21ee05e6e40a8e8e",
-   "changed": "2026-12-08"
+   "hash": "a6c33c4fd380fdc5",
+   "changed": "2026-12-09"
   },
   "area/12110.html": {
    "hash": "d15ae32db4e325c6",
@@ -120,16 +120,16 @@
    "changed": "2026-11-29"
   },
   "area/12150.html": {
-   "hash": "765d6f337fc16d59",
-   "changed": "2026-11-20"
+   "hash": "b8266eea440bc8c2",
+   "changed": "2026-12-09"
   },
   "area/12170.html": {
    "hash": "68b2d18ae2d21c08",
    "changed": "2026-11-20"
   },
   "area/12190.html": {
-   "hash": "35e98b62e6d21b2c",
-   "changed": "2026-12-05"
+   "hash": "d72fd1f9822ff841",
+   "changed": "2026-12-09"
   },
   "area/12210.html": {
    "hash": "ba80e64aba9c60a2",
@@ -220,8 +220,8 @@
    "changed": "2026-11-28"
   },
   "area/26.html": {
-   "hash": "ce6f1f4f3104cde0",
-   "changed": "2026-12-03"
+   "hash": "4f07ec22213466db",
+   "changed": "2026-12-09"
   },
   "area/26110.html": {
    "hash": "2aa5d01c83f06598",
@@ -276,8 +276,8 @@
    "changed": "2026-11-20"
   },
   "area/26500.html": {
-   "hash": "da5767636dc83639",
-   "changed": "2026-11-27"
+   "hash": "3cccdac27e2b1d3c",
+   "changed": "2026-12-09"
   },
   "area/26530.html": {
    "hash": "7a8eda18c96bd81e",
@@ -620,8 +620,8 @@
    "changed": "2026-11-27"
   },
   "area/43.html": {
-   "hash": "32967092d915bf36",
-   "changed": "2026-12-06"
+   "hash": "c1cca930b0732073",
+   "changed": "2026-12-09"
   },
   "area/43111.html": {
    "hash": "803fbb41e6043b94",
@@ -644,8 +644,8 @@
    "changed": "2026-11-20"
   },
   "area/43150.html": {
-   "hash": "5d6d831d6829b6bc",
-   "changed": "2026-11-30"
+   "hash": "39704e7d87297198",
+   "changed": "2026-12-09"
   },
   "area/43720.html": {
    "hash": "b0a90803c1047fb2",
@@ -664,8 +664,8 @@
    "changed": "2026-11-20"
   },
   "area/43750.html": {
-   "hash": "86b09ef48b5123aa",
-   "changed": "2026-11-20"
+   "hash": "285026bcad438673",
+   "changed": "2026-12-09"
   },
   "area/43760.html": {
    "hash": "f7ecbb5cf18f6324",
@@ -1024,8 +1024,8 @@
    "changed": "2026-11-20"
   },
   "area/52.html": {
-   "hash": "2af07c4e1ea29da4",
-   "changed": "2026-12-07"
+   "hash": "55484102ae5ae5ae",
+   "changed": "2026-12-09"
   },
   "area/52111.html": {
    "hash": "530182fa37bfd831",
@@ -1084,12 +1084,12 @@
    "changed": "2026-11-20"
   },
   "area/52800.html": {
-   "hash": "494e821d52cf616d",
-   "changed": "2026-11-20"
+   "hash": "d7bd0b803a898da5",
+   "changed": "2026-12-09"
   },
   "area/index.html": {
-   "hash": "53ac67684b627693",
-   "changed": "2026-12-08"
+   "hash": "64bd28602fb19e38",
+   "changed": "2026-12-09"
   },
   "qna.html": {
    "hash": "d9b689b542548b3d",
