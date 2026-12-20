@@ -1,7 +1,7 @@
 {
  "about": "지역 페이지 기록(내용 지문과 마지막 변경일). scripts/build_area_pages.py 가 관리해요.",
  "total": 12507,
- "dated": 10879,
+ "dated": 10880,
  "pages": {
   "area/11.html": {
    "hash": "f658579988519827",
@@ -108,8 +108,8 @@
    "changed": "2026-11-20"
   },
   "area/12.html": {
-   "hash": "456c94e503247029",
-   "changed": "2026-12-20"
+   "hash": "290dff909148447d",
+   "changed": "2026-12-21"
   },
   "area/12110.html": {
    "hash": "c896b3c5e94ea3b5",
@@ -200,8 +200,8 @@
    "changed": "2026-11-20"
   },
   "area/12830.html": {
-   "hash": "ac77908b0255488c",
-   "changed": "2026-11-20"
+   "hash": "50a5e961f59dd1bf",
+   "changed": "2026-12-21"
   },
   "area/12840.html": {
    "hash": "cde6ffa595e28782",
@@ -1088,8 +1088,8 @@
    "changed": "2026-12-09"
   },
   "area/index.html": {
-   "hash": "d1308d4641586a07",
-   "changed": "2026-12-20"
+   "hash": "e1a60dbf4891d32b",
+   "changed": "2026-12-21"
   },
   "qna.html": {
    "hash": "d9b689b542548b3d",
