@@ -9,6 +9,51 @@
       "evidence": "12월 15일 졸업식을 앞두고 졸업앨범 구입 희망 조사를 하고자 합니다.",
       "url": "https://gwacheon-h.goeay.kr/gwacheon-h/na/ntt/selectNttInfo.do?mi=9187&nttSn=1337616&bbsId=4582",
       "checked": "2026-11-05"
+    },
+    {
+      "id": "E10:7310109",
+      "name": "인천해양과학고등학교",
+      "date": "20261224",
+      "title": "학사일정",
+      "evidence": "24일 : 졸업식, 종업식",
+      "url": "https://mars.icehs.kr/schdList.do?m=0405&s=mars",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "E10:7341066",
+      "name": "간석여자중학교",
+      "date": "20261230",
+      "title": "가정통신문",
+      "evidence": "2026년 12월 30일(수) 10시 30분 / ▶ 1부 전체 졸업식(10:30~11:30)",
+      "url": "https://ganseok.icems.kr/boardCnts/updateCnt.do?action=view&boardID=11719&boardSeq=34402824&lev=0&m=0202&viewBoardID=11719",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "E10:7310057",
+      "name": "인천고등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31일 : 종업식(1,2학년)/졸업식(3학년)",
+      "url": "https://incheon.icehs.kr/schdList.do?m=0202",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "E10:7310213",
+      "name": "작전고등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31일 : 졸업식 및 종업식",
+      "url": "https://jakj.icehs.kr/schdList.do?m=0303&s=jakj",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "E10:7310261",
+      "name": "영종국제물류고등학교",
+      "date": "20270105",
+      "title": "학사일정",
+      "evidence": "05일 : 방학식/졸업식",
+      "url": "https://yjil.icehs.kr/schdList.do?m=0403&s=yjil",
+      "checked": "2026-12-21"
     }
   ]
 }
