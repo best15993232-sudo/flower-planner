@@ -288,6 +288,96 @@
       "evidence": "11일 칸: 졸업식(10:30, 급식X)",
       "url": "https://bonghwa.sen.es.kr/11406/subMenu.do",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "B10:7081513",
+      "name": "월촌중학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31 종업식/졸업식",
+      "url": "https://wolchonnet.sen.ms.kr/79962/subMenu.do",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "J10:7679284",
+      "name": "문시중학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "01.07 (목) 종업식,졸업식",
+      "url": "https://munsi-m.goehs.kr/munsi-m/ps/schdul/selectSchdulMainList.do?mi=11590",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "B10:7010170",
+      "name": "배재고등학교",
+      "date": "20270212",
+      "title": "연간 학사일정",
+      "evidence": "2월 12일 줄: 금 졸업식, 종업식 (연간 학사일정 PDF)",
+      "url": "https://paichai.hs.kr/upload/pdf/academic_calendar.pdf?v=100",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "J10:7569072",
+      "name": "평촌중학교",
+      "date": "20270105",
+      "title": "학사일정",
+      "evidence": "01.05 (화) 졸업식(3학년), 종업식(1,2학년)",
+      "url": "https://pyeongchon-m.goeay.kr/pyeongchon-m/ps/schdul/selectSchdulMainList.do?mi=8985",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "G10:7451050",
+      "name": "대전탄방중학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "08일 : 종업식, 졸업식",
+      "url": "https://tbms.djsch.kr/scheduleH/list.do?section=2&schdYear=2026",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "E10:7310598",
+      "name": "인천아라고등학교",
+      "date": "20270203",
+      "title": "학사일정",
+      "evidence": "03일 : 종업식/졸업식",
+      "url": "https://ara.icehs.kr/schdList.do?m=0203&s=ara",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "J10:7679328",
+      "name": "한백중학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "01.06 (수) 종업식/졸업식",
+      "url": "https://hanbaek-m.goehs.kr/hanbaek-m/ps/schdul/selectSchdulMainList.do?mi=14715",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "J10:7531137",
+      "name": "한빛고등학교",
+      "date": "20270106",
+      "title": "가정통신문",
+      "evidence": "일시 : 2027년 1월 6일(수) 오후 14시",
+      "url": "https://hanbit-h.goepj.kr/hanbit-h/na/ntt/selectNttInfo.do?nttSn=1364722&mi=2625",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "N10:8140214",
+      "name": "천안월봉고등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31일 : 졸업식/종업식",
+      "url": "http://cwb.caehs.kr/schdList.do?m=0901&s=cwb",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "N10:8140229",
+      "name": "온양용화고등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31일 : 종업식(1,2학년), 졸업식(3학년)",
+      "url": "http://yonghwa.cnehs.kr/schdList.do?m=0202&s=yonghwago",
+      "checked": "2026-12-21"
     }
   ]
 }
