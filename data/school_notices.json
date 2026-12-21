@@ -459,6 +459,96 @@
       "evidence": "07일 : 졸업식(3학년), 종업식(1, 2학년)",
       "url": "http://ongo.cnehs.kr/schdList.do?m=0202&s=ongo",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "B10:7010198",
+      "name": "세화여자고등학교",
+      "date": "20270204",
+      "title": "학사일정",
+      "evidence": "학사일정 이미지: 04(목) 졸업식",
+      "url": "https://sehwags.sen.hs.kr/182703/subMenu.do",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "N10:8140104",
+      "name": "천안고등학교",
+      "date": "20270203",
+      "title": "학사일정",
+      "evidence": "03일 : 종업식/졸업식",
+      "url": "http://cheonan.caehs.kr/schdList.do?m=0202&s=cheonan",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "S10:9010431",
+      "name": "김해율하고등학교",
+      "date": "20270203",
+      "title": "학사일정",
+      "evidence": "첫 화면 학사일정: 03 졸업식",
+      "url": "https://gimhaeyulha-h.gne.go.kr/gimhaeyulha-h/main.do",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "J10:7652343",
+      "name": "다산새봄중학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "01/06 종업식, 졸업식",
+      "url": "https://dasansaebom-m.goegn.kr/dasansaebom-m/ps/schdul/selectSchdulInfo.do?mi=4535&schdulSeq=41843",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "J10:7530578",
+      "name": "평택여자고등학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "7 종업식, 졸업식",
+      "url": "https://pyeongtaek-gh-h.goept.kr/pyeongtaek-gh-h/cm/cntnts/cntntsView.do?mi=9530&cntntsId=1490",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "J10:7652071",
+      "name": "마석중학교",
+      "date": "20270106",
+      "title": "가정통신문",
+      "evidence": "일 정: 2027년 1월 6일(수) 11:00~",
+      "url": "https://maseok-m.goegn.kr/maseok-m/na/ntt/selectNttInfo.do?mi=5600&nttSn=1425961",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "J10:7551026",
+      "name": "수내중학교",
+      "date": "20270105",
+      "title": "학사일정",
+      "evidence": "01.05 (화) 2026학년도 종업식/ 졸업식",
+      "url": "https://sunae-m.goesn.kr/sunae-m/ps/schdul/selectSchdulMainList.do?mi=19505",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "J10:7681164",
+      "name": "한가람중학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31 졸업식, 종업식",
+      "url": "https://hangaram-m.goepj.kr/hangaram-m/ps/schdul/selectSchdulInfo.do?mi=6635&schdulSeq=33588",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "B10:7010191",
+      "name": "선정고등학교",
+      "date": "20270127",
+      "title": "학사일정",
+      "evidence": "27 졸업식",
+      "url": "https://sunjung.sen.hs.kr/77474/subMenu.do",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "J10:7751035",
+      "name": "이현중학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "07 종업식/졸업식",
+      "url": "https://www.goeyi.kr/e-hyun-m/ps/schdul/selectSchdulInfo.do?mi=2808&schdulSeq=71454",
+      "checked": "2026-12-21"
     }
   ]
 }
