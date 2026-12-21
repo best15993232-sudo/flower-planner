@@ -378,6 +378,87 @@
       "evidence": "31일 : 종업식(1,2학년), 졸업식(3학년)",
       "url": "http://yonghwa.cnehs.kr/schdList.do?m=0202&s=yonghwago",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "J10:7631008",
+      "name": "평택중학교",
+      "date": "20270108",
+      "title": "가정통신문",
+      "evidence": "일 시 : 2027. 1. 8.(금) 10:00~11:00",
+      "url": "https://pyeongtaek-m.goept.kr/pyeongtaek-m/na/ntt/selectNttInfo.do?nttSn=2584935&mi=2793",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "D10:7240070",
+      "name": "경북예술고등학교",
+      "date": "20270129",
+      "title": "학사일정",
+      "evidence": "1월 29일 칸: 졸업식(3학년) 종업식(1,2학년)",
+      "url": "https://gahs.dge.hs.kr/gahsh/schl/sv/schdulView/schdulCalendarView.do?mi=10042710",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "E10:7310260",
+      "name": "인천원당고등학교",
+      "date": "20270205",
+      "title": "학사일정",
+      "evidence": "05일 : 종업식 및 졸업식",
+      "url": "https://wondang.icehs.kr/schdList.do?m=0205&s=wondang",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "B10:7031199",
+      "name": "신도중학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "7 종업식/졸업식",
+      "url": "https://shindo.sen.ms.kr/19599/subMenu.do",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "D10:7271244",
+      "name": "조암중학교",
+      "date": "20270204",
+      "title": "연간 학사일정",
+      "evidence": "연간계획 표: 종업식.졸업식",
+      "url": "https://joam.dge.ms.kr/joamm/cm/cntnts/cntntsView.do?mi=10101131&cntntsId=10101131",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "B10:7010562",
+      "name": "창동고등학교",
+      "date": "20270205",
+      "title": "학사일정",
+      "evidence": "종업식(1,2학년), 졸업식(3학년)",
+      "url": "https://changdong.sen.hs.kr/122357/subMenu.do",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "T10:9290069",
+      "name": "오현고등학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "08 · 졸업식",
+      "url": "https://school.jje.go.kr/ohyun-h/schl/sv/schdulView/schdulCalendarView.do?mi=10203628&schdlKndSn=113808&selectYearMonth=202701",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "J10:7621314",
+      "name": "신원중학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "06 종업식 및 졸업식",
+      "url": "https://gysinwon-m.goegy.kr/gysinwon-m/ps/schdul/selectSchdulInfo.do?mi=7185&schdulSeq=61166",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "N10:8140061",
+      "name": "온양고등학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "07일 : 졸업식(3학년), 종업식(1, 2학년)",
+      "url": "http://ongo.cnehs.kr/schdList.do?m=0202&s=ongo",
+      "checked": "2026-12-21"
     }
   ]
 }
