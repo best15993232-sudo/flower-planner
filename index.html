@@ -761,6 +761,14 @@ let migrated=false;for(const r of saved){if(!r.eventId){r.eventId=evIdOf(r.schoo
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(saved))}catch{toast('저장하지 못했어요. 백업 파일로 보관해 주세요')}updateCount()}
 function updateCount(pop){$('dot').classList.toggle('on',alertCount()>0);const c=$('cnt');c.textContent=saved.length;c.classList.toggle('on',saved.length>0);if(pop){c.classList.remove('pop');void c.offsetWidth;c.classList.add('pop')}}
 const find=(sid,d)=>saved.find(r=>r.schoolId===sid&&r.date===d);
+/* 같은 학교·같은 날짜 일정이 겹칠 때: 수량·메모를 말없이 지우지 않아요.
+   둘 다 값이 있는데 서로 다르면 '충돌'로 보고 이용자에게 물어요. 한쪽만 비어 있으면 빈 칸만 채워요 */
+const qv=r=>+r.qty||0,nv=r=>String(r.note||'').trim();
+const clash=(a,b)=>(qv(a)>0&&qv(b)>0&&qv(a)!==qv(b))||(nv(a)!==''&&nv(b)!==''&&nv(a)!==nv(b));
+function fillEmpty(keep,from){if(!qv(keep)&&qv(from))keep.qty=qv(from);if(!nv(keep)&&nv(from))keep.note=from.note}
+function takeValues(keep,from){const old={...keep};keep.qty=qv(from);keep.note=String(from.note||'');fillEmpty(keep,old)}
+const brief=r=>`수량 ${qv(r)}개${nv(r)?` · 메모 "${nv(r).slice(0,30)}${nv(r).length>30?'…':''}"`:' · 메모 없음'}`;
+const snapshot=()=>saved.map(x=>({...x}));
 /* 의심 표시: 나이스 날짜가 평소와 달라 보일 때 사유를 돌려줘요 (오류라고 단정하지 않아요) */
 function suspect(s){
   if(!isOk(s)||s.notice)return '';
@@ -1053,9 +1061,13 @@ $('plan').addEventListener('click',e=>{
   if(q){const r=saved.find(x=>x.id===q.dataset.id);const v=setQty(q.dataset.id,(+r.qty||0)+ +q.dataset.q);document.querySelector(`[data-qty="${CSS.escape(q.dataset.id)}"]`).value=v;updateTotal();return}
   const mv=e.target.closest('[data-move]');
   if(mv){const r=saved.find(x=>x.id===mv.dataset.move),ch=r&&changeOf(r);if(ch&&ch.to){
-      const nid=r.schoolId+'@'+ch.to;saved=saved.filter(x=>x.id!==r.id);
-      if(!saved.find(x=>x.id===nid))saved.push({...r,id:nid,date:ch.to,source:'학사일정 등록',ack:undefined});
-      persist();renderPlan();toast(`${fmt(ch.to)}로 옮겼어요`)}return}
+      const nid=r.schoolId+'@'+ch.to,before=snapshot(),ex=saved.find(x=>x.id===nid);let msg=`${fmt(ch.to)}로 옮겼어요`;
+      if(ex){   // 옮길 날짜가 이미 담겨 있으면 그 일정에 합쳐요. 값이 서로 다르면 어느 쪽을 남길지 물어요 (기본: 이미 있는 값)
+        if(clash(ex,r)&&confirm(`${fmt(ch.to)} 일정이 이미 담겨 있어요.\n\n이미 있는 일정: ${brief(ex)}\n옮기는 일정: ${brief(r)}\n\n[확인] 옮기는 일정 값으로 바꾸기\n[취소] 이미 있는 값 그대로 두기`)){takeValues(ex,r);msg=`${fmt(ch.to)} 일정에 합쳤어요 (옮긴 값으로)`}
+        else{fillEmpty(ex,r);msg=`${fmt(ch.to)} 일정에 합쳤어요`}
+        saved=saved.filter(x=>x.id!==r.id);
+      }else saved=saved.map(x=>x.id===r.id?{...r,id:nid,date:ch.to,source:'학사일정 등록',ack:undefined}:x);
+      persist();renderPlan();toast(msg,'되돌리기',()=>{saved=before;persist();renderPlan()})}return}
   const ak=e.target.closest('[data-ack]');
   if(ak){const r=saved.find(x=>x.id===ak.dataset.ack),ch=r&&changeOf(r);if(ch){r.ack=ch.key;persist();renderPlan();toast('알겠어요. 다시 바뀌면 알려드릴게요')}return}
   const d=e.target.closest('[data-del]');
@@ -1090,7 +1102,16 @@ $('file').addEventListener('change',e=>{
     const o=JSON.parse(rd.result);if(o.app!=='flower-planner-preview'||!Array.isArray(o.items))throw Error('다른 형식의 파일이에요');
     const clean=[];for(const r of o.items){if(typeof r.schoolId!=='string'||!BY.has(r.schoolId)||!/^\d{8}$/.test(r.date))continue;
       clean.push({id:r.schoolId+'@'+r.date,schoolId:r.schoolId,eventId:typeof r.eventId==='string'?r.eventId:evIdOf(r.schoolId),type:r.type||'graduation',date:r.date,source:['직접 입력','학사일정 후보 선택'].includes(r.source)?r.source:'학사일정 등록',note:String(r.note||'').slice(0,10000),qty:Math.max(0,Math.min(9999,Math.floor(+r.qty||0))),ack:typeof r.ack==='string'?r.ack:undefined,savedAt:r.savedAt||''})}
-    saved=[...new Map([...saved,...clean].map(r=>[r.id,r])).values()];persist();renderPlan();toast(clean.length+'개 일정을 불러왔어요');
+    /* 이미 있는 일정은 덮어쓰지 않아요. 수량·메모가 서로 다르면 어느 쪽을 남길지 물어요 (기본: 지금 값) */
+    const before=snapshot(),byId=new Map(saved.map(r=>[r.id,r])),clashes=[];let added=0,same=0;
+    for(const c of clean){const ex=byId.get(c.id);if(!ex){saved.push(c);byId.set(c.id,c);added++}else if(clash(ex,c))clashes.push([ex,c]);else{fillEmpty(ex,c);same++}}
+    let useFile=false;
+    if(clashes.length){const [ex,c]=clashes[0],nm=(BY.get(ex.schoolId)||{}).name||'';
+      useFile=confirm(`이미 담긴 일정 중 ${clashes.length}개가 백업 파일과 수량·메모가 달라요.\n\n예) ${nm} ${fmt(ex.date)}\n지금: ${brief(ex)}\n백업: ${brief(c)}\n\n[확인] 백업 파일 값으로 바꾸기\n[취소] 지금 값 그대로 두기 (빈 칸만 채워요)`);
+      for(const [ex,c] of clashes)useFile?takeValues(ex,c):fillEmpty(ex,c)}
+    persist();renderPlan();
+    const dup=same+clashes.length;
+    toast(`새 일정 ${added}개를 불러왔어요`+(dup?` · 이미 있던 ${dup}개는 ${clashes.length&&useFile?'백업 값으로 바꿨어요':'지금 값을 지켰어요(빈 칸만 채움)'}`:''),'되돌리기',()=>{saved=before;persist();renderPlan()});
   }catch(err){toast('파일을 읽지 못했어요: '+err.message)}finally{e.target.value=''}};
   rd.readAsText(f,'utf-8');
 });
