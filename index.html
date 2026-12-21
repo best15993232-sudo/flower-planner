@@ -648,7 +648,7 @@ body{background:var(--bg);color:var(--ink)}
   <div class="fsec"><h4>졸업식 기간 <button class="linkbtn" id="resetRange" type="button">지우기</button></h4>
     <div class="range-pills pillrow" id="rangePills" role="group" aria-label="빠른 기간 선택"><button type="button" data-days="1" aria-pressed="false">내일</button><button type="button" data-days="3" aria-pressed="false">3일</button><button type="button" data-days="7" aria-pressed="false">일주일</button><button type="button" data-days="30" aria-pressed="false">한 달</button></div>
     <div class="range-grid"><label>시작일<input type="date" id="fromDate" aria-label="졸업 시작일" value=""></label><label>종료일<input type="date" id="toDate" aria-label="졸업 종료일" value=""></label></div>
-    <p id="rangeHint" class="hint">기간을 정하면 그 사이에 졸업식이 있는 학교만 보여줘요.</p>
+    <p id="rangeHint" class="hint">오늘 졸업식부터 보여줘요. 지난 졸업식을 보려면 시작일을 지난 날짜로 골라 주세요.</p>
   </div>
   <div class="fsec"><h4>남녀 <small>안 볼 곳은 눌러서 빼세요</small></h4><div class="pillrow" id="genders"><button type="button" data-g="co">남녀공학</button><button type="button" data-g="f">여학교</button><button type="button" data-g="m">남학교</button></div></div>
   <div class="fsec"><h4>최종학년 학생 수 <small>초 6학년 · 중고 3학년</small></h4><div class="chips row2">
@@ -731,11 +731,16 @@ function joinPlaces(places,events){
 }
 const candidateDates=s=>s.dates.length?s.dates:(REVIEW_DATES[s.id]||[]);
 const between=(d,f,t)=>(!f||d>=f)&&(!t||d<=t);
-function rangeOK(s){   // 졸업식 기간 조건 (학교 찾기·내 주변 공통)
-  const f=$('fromDate').value.replaceAll('-',''), t=$('toDate').value.replaceAll('-','');
-  if(f&&t&&f>t)return false;
+/* 지난 졸업식은 기본으로 숨겨요: 오늘 졸업식부터 보여요 (당일에 찾는 손님이 가장 급해요).
+   시작일을 어제나 그 전으로 고르면(또는 종료일만 지난 날로 고르면) 지난 학교도 나와요. 학교 이름을 검색할 때는 숨기지 않아요 */
+let CUT='';
+function rangeOK(s,searching){   // 졸업식 기간 조건 (학교 찾기·내 주변 공통)
+  const f0=$('fromDate').value.replaceAll('-',''), t=$('toDate').value.replaceAll('-','');
+  if(f0&&t&&f0>t)return false;
+  const c=candidateDates(s), f=f0||(searching||(t&&t<CUT)?'':CUT);
   if(!f&&!t)return true;
-  return candidateDates(s).some(d=>between(d,f,t));
+  if(!c.length)return !f0&&!t;   // 날짜가 아직 없는 학교는 기간을 고르지 않았을 때만
+  return c.some(d=>between(d,f,t));
 }
 
 const toDate=d=>new Date(+d.slice(0,4),+d.slice(4,6)-1,+d.slice(6,8));
@@ -808,14 +813,14 @@ const ALL_KINDS=['초등학교','중학교','고등학교','대학'];
 const st={status:'confirmed',kinds:new Set(ALL_KINDS),region:'',sort:'date',shown:PAGE,list:[],tab:'find',open:null};
 
 function filtered(){
-  const qs=$('q').value.trim().split(/\s+/).map(norm).filter(Boolean),q=qs.join('');dist.clear();   // 띄어 쓴 낱말은 모두 들어간 학교만 (예: '분당 정자동')
+  const qs=$('q').value.trim().split(/\s+/).map(norm).filter(Boolean),q=qs.join('');dist.clear();CUT=isoDay(0).replaceAll('-','');   // 띄어 쓴 낱말은 모두 들어간 학교만 (예: '분당 정자동')
   let m=SCHOOL_DATA.filter(s=>{
     if(!st.kinds.has(UNIV_KINDS.includes(s.kind)?'대학':s.kind))return false;   // 여러 학교급을 같이 고를 수 있어요
     if(!passCoedu(s)||!passSize(s))return false;
     if(st.status==='confirmed'&&!isOk(s))return false;
     if(st.status==='pending'&&(isOk(s)||isNQ(s)))return false;
     if(q){const h=norm(s.name+s.address+s.dong);if(!qs.every(w=>h.includes(w)))return false}   // 이름·도로명 주소·옛 주소 동 이름
-    if(!rangeOK(s))return false;
+    if(!rangeOK(s,!!q))return false;
     if(LOC){   // 기준 위치가 있으면 반경 안만. 학교 이름을 검색할 때는 전국에서 찾아요
       if(!Number.isFinite(s.lat))return false;
       const d=hav(LOC.lat,LOC.lon,s.lat,s.lon);if(!q&&d>RADIUS)return false;dist.set(s.id,d);
@@ -1182,7 +1187,7 @@ function rangeChanged(){
   $('rangeHint').classList.toggle('warnrange',bad);
   $('rangeHint').textContent=bad?'시작일이 종료일보다 늦어요. 날짜를 다시 선택해 주세요.':
     RANGE_DAYS===1?`내일(${md(t)}) 졸업식이 있는 학교만 보여줘요.`:RANGE_DAYS?`오늘부터 ${RANGE_NAME[RANGE_DAYS]} 안(~${md(t)})에 졸업식이 있는 학교만 보여줘요.`:
-    (f||t)?'이 기간에 졸업식이 있는 학교만 보여줘요.':'기간을 정하면 그 사이에 졸업식이 있는 학교만 보여줘요.';
+    (f||t)?'이 기간에 졸업식이 있는 학교만 보여줘요.':'오늘 졸업식부터 보여줘요. 지난 졸업식을 보려면 시작일을 지난 날짜로 골라 주세요.';
   filtersChanged();
 }
 document.addEventListener('click',e=>{
