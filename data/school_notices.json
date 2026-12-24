@@ -6264,6 +6264,1284 @@
       "evidence": "2027.01.07 졸업식 및 종업식",
       "url": "https://school.cbe.go.kr/cheongan-e/M010309/list.do?y=2027&m=1",
       "checked": "2026-12-22"
+    },
+    {
+      "id": "H10:7491238",
+      "name": "고헌중학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "27.01.07 - 종업식,졸업식",
+      "url": "https://school.use.go.kr/goheon-m/M010304/list?y=2027&m=1",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "C10:7211226",
+      "name": "정관중학교",
+      "date": "20270203",
+      "title": "학사일정",
+      "evidence": "2월 3일(수) 칸: • 졸업식 • 종업식",
+      "url": "https://school.busanedu.net/jeonggwan-m/sv/schdulView/schdulCalendarView.do?mi=649446",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "C10:7201262",
+      "name": "오션중학교",
+      "date": "20270105",
+      "title": "가정통신문",
+      "evidence": "※ 12/30(수) 학예제, 1/5(화) 종업식 및 졸업식 일정은 별도 안내 예정",
+      "url": "https://school.busanedu.net/ocean-m/na/ntt/selectNttInfo.do?nttSn=53872928&mi=1037967",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "H10:7501020",
+      "name": "울산서여자중학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "27.01.08 - 졸업식, 종업식",
+      "url": "https://school.use.go.kr/ussg-m/M010308/list?y=2027&m=1",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "H10:7501056",
+      "name": "옥동초등학교",
+      "date": "20270115",
+      "title": "학사일정",
+      "evidence": "27.01.15 - 졸업식",
+      "url": "https://school.use.go.kr/okdong-e/M010309/list?y=2027&m=1",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "H10:7501021",
+      "name": "울산중앙중학교",
+      "date": "20261216",
+      "title": "학사일정",
+      "evidence": "26.12.16 - 졸업식",
+      "url": "https://school.use.go.kr/usjm-m/M010302/list?y=2026&m=12",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:7140240",
+      "name": "여수공업고등학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "06 · 제75회 졸업식",
+      "url": "https://yeosu-th.jge.hs.kr/yeosu-th_hs/schl/sv/schdulView/schdulCalendarView.do?mi=151035",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "C10:7150103",
+      "name": "부산남일고등학교",
+      "date": "20270204",
+      "title": "학사일정",
+      "evidence": "2월 24주: 1 월19 개학 | 2 화21 | 3 수21 | 4 목18 졸업식 | 5 금16 종업식",
+      "url": "https://school.busanedu.net/bsnamil-h/cm/cntnts/cntntsView.do?mi=1027904&cntntsId=16918",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "C10:7191015",
+      "name": "남일중학교",
+      "date": "20270203",
+      "title": "학사일정",
+      "evidence": "2월 21주: 1 월19 개학 | 2 화19 | 3 종업식/졸업식 | 4 학년말방학 | 5 학년말방학",
+      "url": "https://school.busanedu.net/namil-m/na/ntt/selectNttInfo.do?nttSn=53544274&mi=1043399",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "H10:7480069",
+      "name": "대송고등학교",
+      "date": "20261216",
+      "title": "가정통신문",
+      "evidence": "1. 일시 : 2026. 12. 16.(수) 오전 10:00 (시간: 10:00)",
+      "url": "https://school.use.go.kr/daesong-h/M010302/view/3652652",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "H10:7491167",
+      "name": "유곡중학교",
+      "date": "20270108",
+      "title": "연간 학사일정",
+      "evidence": "27.1 21 4 전교학생회 선거 5 졸업진급사정회 6 7 8 졸업식 종업식 9",
+      "url": "https://school.use.go.kr/ukok-m/M010304/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:7140192",
+      "name": "순천공업고등학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "2027.01.06 (수) 졸업식",
+      "url": "https://sungong.jge.hs.kr/sungong_hs/main.do?sysId=sungong_hs",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "H10:7501026",
+      "name": "범서중학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "27.01.08 - 종업식/졸업식",
+      "url": "https://school.use.go.kr/beomseo-m/M010305/list?y=2027&m=1",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "C10:7211012",
+      "name": "동백중학교",
+      "date": "20270204",
+      "title": "학사일정",
+      "evidence": "2월 21주: 1 개학식 | 2 | 3 | 4 졸업식, 종업식",
+      "url": "https://school.busanedu.net/tongbaek-m/cm/cntnts/cntntsView.do?mi=687388&cntntsId=16374",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "C10:7191214",
+      "name": "온샘초등학교",
+      "date": "20270212",
+      "title": "학사일정",
+      "evidence": "2월 12일(금) 칸: • 졸업식,종업식 (같은 주: 7·8일 설연휴, 9일 대체공휴일, 13일 학년말방학)",
+      "url": "https://school.busanedu.net/onsaem-e/sv/schdulView/schdulCalendarView.do?mi=1053792",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "H10:7491158",
+      "name": "방어진중학교",
+      "date": "20261222",
+      "title": "연간 학사일정",
+      "evidence": "22.종업식/졸업식",
+      "url": "https://school.use.go.kr/bangjung-m/M010302/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:7140222",
+      "name": "순천매산여자고등학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "01.07 졸업식",
+      "url": "https://msgh.jge.hs.kr/msgh_hs/main.do?sysId=msgh_hs",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "H10:7501018",
+      "name": "옥현중학교",
+      "date": "20270108",
+      "title": "연간 학사일정",
+      "evidence": "8 졸업식, 방학식",
+      "url": "https://school.use.go.kr/okhyun-m/M01030202/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "F10:7140373",
+      "name": "광주공업고등학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "종업식/졸업식(8)",
+      "url": "https://gt.jge.hs.kr/page.php?id=10",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "H10:7480108",
+      "name": "문현고등학교",
+      "date": "20270204",
+      "title": "학사일정",
+      "evidence": "27.02.04 - 종업식 및 졸업식",
+      "url": "https://school.use.go.kr/munhyun-h/M010502/list?y=2027&m=2",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8552015",
+      "name": "광양백운중학교",
+      "date": "20270205",
+      "title": "학사일정",
+      "evidence": "02.05 종업식,졸업식",
+      "url": "https://gybaegun.jge.ms.kr/gybaegun_ms/main.do?sysId=gybaegun_ms",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "H10:7501033",
+      "name": "언양중학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "27.01.07 - 졸업/종업식",
+      "url": "https://school.use.go.kr/eonyang-m/M010301/list?y=2027&m=1",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "H10:7491154",
+      "name": "대송중학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "26.12.31 - 겨울방학식 및 졸업식",
+      "url": "https://school.use.go.kr/daesong-m/M010303/list?y=2026&m=12",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "H10:7480075",
+      "name": "울산경의고등학교",
+      "date": "20270204",
+      "title": "학사일정",
+      "evidence": "27.02.04 - 졸업식",
+      "url": "https://school.use.go.kr/gyeongui-h/M010302/list?y=2027&m=2",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:7140164",
+      "name": "봉황고등학교",
+      "date": "20270204",
+      "title": "학사일정",
+      "evidence": "02.04 졸업식(3학년)",
+      "url": "https://bonghwang.jge.hs.kr/bonghwang_hs/main.do?sysId=bonghwang_hs",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "H10:7491151",
+      "name": "농소중학교",
+      "date": "20270203",
+      "title": "연간 학사일정",
+      "evidence": "3 졸업식/종업식 (2월 22주차 수요일 칸, 이미지 표)",
+      "url": "https://school.use.go.kr/nongso-m/M010303/view/3547048",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8502012",
+      "name": "목포하당중학교",
+      "date": "20270205",
+      "title": "학사일정",
+      "evidence": "02.05 종업식,졸업식",
+      "url": "https://mokpohadang.jge.ms.kr/mokpohadang_ms/main.do?sysId=mokpohadang_ms",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "H10:7480198",
+      "name": "울산상업고등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "종업식 및 졸업식(31)",
+      "url": "https://school.use.go.kr/ulsan-h/M010210/",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "H10:7491178",
+      "name": "화진중학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "27.01.06 - 졸업식 및 종업식",
+      "url": "https://school.use.go.kr/hwajin-m/M010503/list?y=2027&m=1",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "H10:7501011",
+      "name": "무거중학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "27.01.08 - 졸업식/종업식",
+      "url": "https://school.use.go.kr/mugeo-m/M010307/list?y=2027&m=1",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "S10:9161025",
+      "name": "고성여자중학교",
+      "date": "20261228",
+      "title": "학사일정",
+      "evidence": "2026년 12월 28일 월요일 일정: *종업식 및 졸업식",
+      "url": "https://goseongyeo-m.gne.go.kr/goseongyeo-m/sv/schdulView/schdulCalendarView.do?mi=210636",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "Q10:8622011",
+      "name": "장흥초등학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "08 · 종업식, 졸업식",
+      "url": "https://jangheung.jge.es.kr/jangheung_es/schl/sv/schdulView/schdulCalendarView.do?mi=90809",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:7140280",
+      "name": "영산고등학교",
+      "date": "20270205",
+      "title": "학사일정",
+      "evidence": "05 졸업식",
+      "url": "https://yeongsan.jge.hs.kr/yeongsan_hs/main.do?sysId=yeongsan_hs",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "H10:7480143",
+      "name": "울산마이스터고등학교",
+      "date": "20270108",
+      "title": "연간 학사일정",
+      "evidence": "27.01.08 - 졸업식, 종업식",
+      "url": "https://school.use.go.kr/ulsanmeister-h/M010404/list?y=2027&m=1",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:7140172",
+      "name": "담양고등학교",
+      "date": "20270204",
+      "title": "학사일정",
+      "evidence": "02.04 졸업식",
+      "url": "https://damyang.jge.hs.kr/damyang_hs/main.do?sysId=damyang_hs",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:7140298",
+      "name": "영광공업고등학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "01.07 졸업식, 종업식 및 겨울방학 선언",
+      "url": "https://yeongkwang.jge.hs.kr/yeongkwang_hs/main.do?sysId=yeongkwang_hs",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "S10:9051033",
+      "name": "예하초등학교",
+      "date": "20270205",
+      "title": "공지사항",
+      "evidence": "◆5(금) 종업식/졸업식",
+      "url": "https://yeha-p.gne.go.kr/yeha-p/na/ntt/selectNttInfo.do?mi=61535&nttSn=100056421",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "Q10:8612012",
+      "name": "능주중학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "12.31 제58회 졸업식",
+      "url": "https://neungju.jge.ms.kr/neungju_ms/main.do?sysId=neungju_ms",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "C10:7211072",
+      "name": "재송초등학교",
+      "date": "20270212",
+      "title": "학사일정",
+      "evidence": "02.12 종업식/졸업식",
+      "url": "https://school.busanedu.net/jaesong-e/main.do",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "C10:7171042",
+      "name": "덕원중학교",
+      "date": "20270203",
+      "title": "학사일정",
+      "evidence": "02.03 졸업식,종업식",
+      "url": "https://school.busanedu.net/deogweon-m/main.do",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "Q10:8562003",
+      "name": "담양중학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "08 종업식 / 졸업식",
+      "url": "https://damyang.jge.ms.kr/damyang_ms/main.do?sysId=damyang_ms",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8592005",
+      "name": "녹동중학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "01.06 종업식 및 졸업식",
+      "url": "https://nokdong.jge.ms.kr/nokdong_ms/main.do?sysId=nokdong_ms",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "J10:7652025",
+      "name": "금곡중학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "2027 년 1 월 (3 일 ) ... 6 졸업식 및 종업식 , 자율 (2)",
+      "url": "https://geumgok-m.goegn.kr/geumgok-m/cm/cntnts/cntntsView.do?mi=10909&cntntsId=2592",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "Q10:8562004",
+      "name": "담양여자중학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "07 졸업식,종업식",
+      "url": "https://dy-girls.jge.ms.kr/dy-girls_ms/main.do?sysId=dy-girls_ms",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "E10:7351007",
+      "name": "강화초등학교",
+      "date": "20261231",
+      "title": "가정통신문",
+      "evidence": "종업식 졸업식 · 목 2026.12.31.( ) 학교 상황에 따라 변동될 수 있음",
+      "url": "https://ganghwa.icees.kr/boardCnts/updateCnt.do?m=0202&s=ganghwa&boardID=230145&viewBoardID=230145&boardSeq=34129346&lev=0&action=view&searchType=&statusYN=W&page=1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "Q10:8682007",
+      "name": "영광홍농중학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "01.07 졸업식 및 방학식",
+      "url": "https://hongnong.jge.ms.kr/hongnong_ms/main.do?sysId=hongnong_ms",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8652004",
+      "name": "영암중학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "01.08졸업식 종업식",
+      "url": "https://yeongam.jge.ms.kr/yeongam_ms/main.do?sysId=yeongam_ms",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8702008",
+      "name": "노화중학교",
+      "date": "20270105",
+      "title": "학사일정",
+      "evidence": "05 졸업식 및 종업식(겨울방학식)",
+      "url": "https://nohwa.jge.ms.kr/nohwa_ms/main.do?sysId=nohwa_ms",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8562008",
+      "name": "담양수북중학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "08 · 졸업, 종업식",
+      "url": "https://dysb.jge.ms.kr/dysb_ms/schl/sv/schdulView/schdulCalendarView.do?mi=60550",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8632038",
+      "name": "청람중학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "08 · 졸업식, 종업식",
+      "url": "https://chungram.jge.ms.kr/chungram_ms/schl/sv/schdulView/schdulCalendarView.do?mi=53063",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "E10:7321082",
+      "name": "용유중학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "* 2학기 : 8.21 ~ 1.13 * 재량 휴업일 : 05. 01.(금), 05.04.(월), 09.23.(수) 11.19.(목) * 학년말방학 : 01.09 ~ 02.28. * 졸업식 및 종업식 : 01.08.(금)",
+      "url": "http://yongyu.icems.kr/boardCnts/updateCnt.do?m=0108&s=yongyums&boardID=224004&viewBoardID=224004&boardSeq=34206742&lev=0&action=view&searchType=&statusYN=W&page=1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "Q10:8602010",
+      "name": "예당중학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "종업식 및 70회 졸업식",
+      "url": "https://yedang.jge.ms.kr/yedang_ms/schl/sv/schdulView/schdulCalendarView.do?mi=147243",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8622012",
+      "name": "장흥서초등학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "7 월 학부모상담주간 수 숲체험 토 월 목 졸업식 일 설날 7 (2027. 1 열: 7 목 졸업식)",
+      "url": "https://jangheung-seo.jge.es.kr/search/search.jsp",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8552008",
+      "name": "진상중학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "종업식 및 졸업식",
+      "url": "https://jinsang.jge.ms.kr/jinsang_ms/schl/sv/schdulView/schdulCalendarView.do?mi=97141",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8672005",
+      "name": "함평월야중학교",
+      "date": "20270105",
+      "title": "학사일정",
+      "evidence": "졸업식, 종업식",
+      "url": "https://wolya.jge.ms.kr/wolya_ms/schl/sv/schdulView/schdulCalendarView.do?mi=145733",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "E10:7351025",
+      "name": "하점초등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31 종업식, 졸업식",
+      "url": "https://hajeom.icees.kr/main.do",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "N10:8231015",
+      "name": "외산중학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31일 : 졸업식·종업식",
+      "url": "http://www.oesan.cnems.kr/schdList.do?m=0510&s=oesan_m",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "Q10:7140230",
+      "name": "벌교여자고등학교",
+      "date": "20270204",
+      "title": "학사일정",
+      "evidence": "04 졸업식 및 종업식",
+      "url": "https://beolgyogirls.jge.hs.kr/beolgyogirls_hs/main.do?sysId=beolgyogirls_hs",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8722005",
+      "name": "하의중학교",
+      "date": "20270105",
+      "title": "학사일정",
+      "evidence": "05 [중,고] 졸업식 및 방학식",
+      "url": "https://hi-go.jge.hs.kr/hi-go_hs/main.do?sysId=hi-go_hs",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "K10:7942032",
+      "name": "상서중학교",
+      "date": "20270105",
+      "title": "학사일정",
+      "evidence": "05 54회 졸업식",
+      "url": "https://sang-seo.gwe.ms.kr/main.do",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7832059",
+      "name": "성산초등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "12.31 종업식 및 졸업식",
+      "url": "https://seongsan.gwe.es.kr/main.do",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7961007",
+      "name": "신남중학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31 졸업,종업식",
+      "url": "https://sinnam.gwe.ms.kr/main.do",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7922041",
+      "name": "임계중학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "23 | 12.28 – 01.01 | (목) 졸업식,종업식",
+      "url": "https://imgye.gwe.ms.kr/boardCnts/view.do?boardID=22353&boardSeq=9444676&lev=0&s=imgyems&m=0204",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "S10:9131011",
+      "name": "산인초등학교",
+      "date": "20270212",
+      "title": "학사일정",
+      "evidence": "02. 12 종업식, 졸업식",
+      "url": "https://sanin-p.gne.go.kr/sanin-p/main.do",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "S10:9211027",
+      "name": "웅양중학교",
+      "date": "20270205",
+      "title": "학사일정",
+      "evidence": "2월 ... .졸업식.종업식(5일) .설날(7일) .대체공휴일(9일) .봄방학((2027.2.6~.2.28.)",
+      "url": "https://ungyang-m.gne.go.kr/ungyang-m/na/ntt/selectNttInfo.do?nttSn=100071944&mi=550197",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "Q10:8592027",
+      "name": "포두초등학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "08 초등 졸업식 및 종업식",
+      "url": "https://podu.jge.es.kr/podu_es/main.do?sysId=podu_es",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "N10:8222024",
+      "name": "강경중앙초등학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "08일 : 종업식 및 졸업식",
+      "url": "http://kgjoongang.cnees.kr/schdList.do?m=0202&s=kgjoongang",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "N10:8241016",
+      "name": "마산초등학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "06일 : 졸업식, 종업식",
+      "url": "http://www.cms.cnees.kr/schdList.do?m=0206&s=cms",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "N10:8222056",
+      "name": "청동초등학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "06일 : 겨울방학식, 종업 및 졸업식",
+      "url": "http://nonsan-cheongdong.cnees.kr/schdList.do?m=0208&s=nonsan_cheongdong",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7812068",
+      "name": "서상초등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "12.31 겨울방학 및 졸업식 (1~5학년 2교시,6학년 4교시, 급식없음)",
+      "url": "https://seosang.gwe.es.kr/schedule/view.do?seq=1914979&m=0308",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7881030",
+      "name": "속초초등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31 졸업식 및 종업식",
+      "url": "https://hcsokcho.gwe.es.kr/schedule/view.do?seq=1918682&m=0201",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7881034",
+      "name": "주봉초등학교",
+      "date": "20261229",
+      "title": "학사일정",
+      "evidence": "29 ㆍ종업식, 졸업식",
+      "url": "https://jubong.gwe.es.kr/schedule/view.do?seq=1917675&m=0507",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "R10:8911025",
+      "name": "금천초등학교",
+      "date": "20270205",
+      "title": "학사일정",
+      "evidence": "02.05 종업식 및 졸업식",
+      "url": "https://school.gyo6.net/geumcheones/schl/sv/schdulView/schdulDetailView.do?mi=123944&schdulSeq=1750212",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "R10:8771123",
+      "name": "아화중학교",
+      "date": "20270105",
+      "title": "학사일정",
+      "evidence": "01. 05 졸업, 종업식",
+      "url": "https://school.gyo6.net/ahwams/schl/sv/schdulView/schdulDetailView.do?mi=101492&schdulSeq=1748208",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "R10:8971048",
+      "name": "온정중학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "01. 06 졸업식 및 종업식",
+      "url": "https://school.gyo6.net/onjeong/schl/sv/schdulView/schdulDetailView.do?mi=160426&schdulSeq=1736434",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "P10:8462031",
+      "name": "창북초등학교",
+      "date": "20270204",
+      "title": "학사일정",
+      "evidence": "2027.02.04 졸업식 및 종업식",
+      "url": "https://school.jbedu.kr/changbuk/M010303/list.do?y=2027&m=2",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "N10:8191023",
+      "name": "강당초등학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "07일 : 종업식, 졸업식",
+      "url": "http://kangdang.cnees.kr/schdList.do?m=020202&s=kangdang",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "N10:8161016",
+      "name": "경천중학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "06일 : 겨울방학식 · 졸업식",
+      "url": "http://kyongchon.cnems.kr/schdList.do?m=0201&s=kyongchon",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "N10:8151044",
+      "name": "도하초등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31일 : 졸업식",
+      "url": "http://doha.caees.kr/schdList.do?m=0202&s=doha",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "N10:8241026",
+      "name": "송석초등학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "07일 : 종업식, 졸업식",
+      "url": "http://songseok.cnees.kr/schdList.do?m=0204&s=songseok",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7882055",
+      "name": "내면중학교",
+      "date": "20261230",
+      "title": "학사일정",
+      "evidence": "기간 2026/12/30 ~ 2026/12/30 / 일정 졸/종업식",
+      "url": "https://naemyeon.gwe.ms.kr/schedule/view.do?seq=1918379&m=0401&s=naemyeonm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7872022",
+      "name": "미로초등학교",
+      "date": "20261231",
+      "title": "가정통신문",
+      "evidence": "제90회 졸업식 ◆ 일시: 2026년 12월 31일(목) 10:30 ◆ 장소: 다목적실 (시간: 10:30)",
+      "url": "https://miro.gwe.es.kr/boardCnts/view.do?s=miro&m=0203&boardID=36905&boardSeq=9765221&lev=0&page=1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7952027",
+      "name": "용하중학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "기간 2026/12/31 ~ 2026/12/31 / 일정 졸업식",
+      "url": "https://yh.gwe.ms.kr/schedule/view.do?seq=1869619&m=0203&s=yhms",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7961022",
+      "name": "하남초등학교",
+      "date": "20270105",
+      "title": "학사일정",
+      "evidence": "기간 2027/01/05 ~ 2027/01/05 / 일정 졸업식",
+      "url": "https://injehanam.gwe.es.kr/schedule/view.do?seq=1910462&m=0202&s=injehanames",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "J10:7661027",
+      "name": "송삼초등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "일정제목 종업식 및 졸업식 / 기간 2026/12/31 ~ 2026/12/31",
+      "url": "https://songsam-e.goeyj.kr/songsam-e/ps/schdul/selectSchdulInfo.do?mi=770&schdulSeq=28700",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "E10:7351013",
+      "name": "명신초등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31 종업식(1~6학년) 및 졸업식(6학년)-급식없음",
+      "url": "https://ms.icees.kr/main.do",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "Q10:8602019",
+      "name": "노동초등학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "01.07 졸업식 및 종업식",
+      "url": "https://nodong.jge.es.kr/nodong_es/main.do?sysId=nodong_es",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8702034",
+      "name": "노화북초등학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "01.07 종업식 및 졸업식",
+      "url": "https://nohwabuk.jge.es.kr/nohwabuk_es/main.do?sysId=nohwabuk_es",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8572007",
+      "name": "삼기초등학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "01.07 졸업식 및 종업식",
+      "url": "https://gs-samgi.jge.es.kr/gs_samgi_es/main.do?sysId=gs_samgi_es",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8532025",
+      "name": "왕곡초등학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "01.08 종업식 및 졸업식",
+      "url": "https://njwanggok.jge.es.kr/njwanggok_es/main.do?sysId=njwanggok_es",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8722020",
+      "name": "자은초등학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "07 · 종업/졸업식",
+      "url": "https://sa-jaeun.jge.es.kr/sa-jaeun_es/schl/sv/schdulView/schdulCalendarView.do?mi=128077",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8722014",
+      "name": "장산중학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "08 · (종업·졸업식) · 졸업 종업식",
+      "url": "https://sa-jangsan.jge.ms.kr/sa-jangsan_ms/schl/sv/schdulView/schdulCalendarView.do?mi=128377",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "N10:8261030",
+      "name": "서부초등학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "08일 : 제92회 졸업식/종업식",
+      "url": "http://seobu.cnees.kr/schdList.do?m=0206&s=seobu_e",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "N10:8201011",
+      "name": "진산중학교",
+      "date": "20270105",
+      "title": "학사일정",
+      "evidence": "05일 : 졸업식, 종업식",
+      "url": "http://jinsanm.cnems.kr/schdList.do?m=0402&s=jinsanm",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7832044",
+      "name": "강동초등학교",
+      "date": "20261230",
+      "title": "학사일정",
+      "evidence": "기간 2026/12/30 ~ 2026/12/30 / 일정 종업식 및 졸업식",
+      "url": "https://kangdong.gwe.es.kr/schedule/view.do?seq=1916152&m=0208&s=kangdong",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7942027",
+      "name": "풍산초등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31 - 6학년 졸업식",
+      "url": "https://pung-san.gwe.es.kr/main.do",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7881013",
+      "name": "화촌중학교",
+      "date": "20261231",
+      "title": "공지사항",
+      "evidence": "12월 21주 12.28~01.01. 목요일 칸: 졸업식 종업식 (금요일 칸: 신정)",
+      "url": "https://hwachon.gwe.ms.kr/boardCnts/view.do?s=hwachon&m=0201&boardID=35549&boardSeq=9475764&lev=0&page=1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "S10:9081034",
+      "name": "서포중학교",
+      "date": "20270106",
+      "title": "공지사항",
+      "evidence": "6 | (1월) 수 | 졸업식/종업식",
+      "url": "https://seopo-m.gne.go.kr/seopo-m/na/ntt/selectNttInfo.do?mi=90800&nttSn=100063984",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "Q10:8622007",
+      "name": "장흥유치중학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "01.07 졸업식 및 종업식",
+      "url": "https://yuchi.jge.ms.kr/yuchi_ms/main.do?sysId=yuchi_ms",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "N10:8251026",
+      "name": "합천초등학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "08일 : 종업식, 졸업식",
+      "url": "http://habchon.cnees.kr/schdList.do?m=0609&s=habchon",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7961023",
+      "name": "한계초등학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "7 종업식 및 졸업식",
+      "url": "https://hangye.gwe.es.kr/schedule/list.do?m=0209&s=hangye",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "R10:8931040",
+      "name": "벽진중학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "01. 06 종업식, 졸업식",
+      "url": "https://school.gyo6.net/byeokjinms/schl/sv/schdulView/schdulDetailView.do?mi=108351&schdulSeq=1774907",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "R10:8831063",
+      "name": "은척초등학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "01. 08종업식 및 졸업식",
+      "url": "https://school.gyo6.net/euncheok/schl/sv/schdulView/schdulDetailView.do?mi=119201&schdulSeq=1853271",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "E10:7321016",
+      "name": "연평초등학교",
+      "date": "20261230",
+      "title": "학사일정",
+      "evidence": "종업식, 졸업식(30)",
+      "url": "https://ypschool.icehs.kr/sub/info.do?page=0202&m=02020102&s=yphs",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "N10:8161027",
+      "name": "구산초등학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "06일 : 2026학년도 종업식 및 졸업식",
+      "url": "http://kusan.cnees.kr/schdList.do?m=0204&s=kusan",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "N10:8231018",
+      "name": "궁남초등학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "08일 : 종업식 졸업식",
+      "url": "http://www.gungnam.cnees.kr/schdList.do?m=0204&s=gungnam",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "N10:8161031",
+      "name": "덕암초등학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "06일 : 졸업식 및 종업식",
+      "url": "http://gdukam.cnees.kr/schdList.do?m=0201&s=gdukam",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "M10:8111011",
+      "name": "가곡초등학교",
+      "date": "20270105",
+      "title": "학사일정",
+      "evidence": "2027.01.05 - 졸업식",
+      "url": "https://school.cbe.go.kr/gagok-e/M010306/list.do?y=2027&m=1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "M10:8021050",
+      "name": "노은초등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31 졸업식 및 종업식",
+      "url": "https://school.cbe.go.kr/noeun-e",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "M10:8031012",
+      "name": "제천덕산중학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31 졸업식 및 방학식",
+      "url": "https://school.cbe.go.kr/deoksan-e",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7882058",
+      "name": "두촌중학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "12.31 졸업종업식",
+      "url": "https://duchon.gwe.ms.kr/main.do",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7881025",
+      "name": "반곡초등학교",
+      "date": "20261230",
+      "title": "학사일정",
+      "evidence": "12.30 종업식, 졸업식",
+      "url": "https://kwhbangok.gwe.es.kr/main.do",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7811043",
+      "name": "오동초등학교",
+      "date": "20261230",
+      "title": "공지사항",
+      "evidence": "일시 : 2026년 12월 30일(수), 11:00 / 장소 : 달빛관 (시간: 11:00)",
+      "url": "https://odong.gwe.es.kr/boardCnts/view.do?s=odonges&m=0202&boardID=62742&boardSeq=9763643&lev=0&page=1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7911026",
+      "name": "장평초등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31졸업식, 종업식",
+      "url": "https://jangpy.gwe.es.kr/main.do",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7811048",
+      "name": "추곡초등학교",
+      "date": "20261231",
+      "title": "공지사항",
+      "evidence": "41 12.28~12.31 28 29 30 31 4 신정 (1) 종업식 , 졸업식 (31)",
+      "url": "http://chugok.gwe.es.kr/boardCnts/view.do?m=0607&boardID=65378&viewBoardID=65378&boardSeq=9488469&lev=0&statusYN=W&page=1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "J10:7652040",
+      "name": "남양주송촌초등학교",
+      "date": "20270106",
+      "title": "가정통신문",
+      "evidence": "1. 일시 : 2027. 1. 6.(수) 10:30~ (시간: 10:30)",
+      "url": "https://nyjsongchon-e.goegn.kr/nyjsongchon-e/na/ntt/selectNttInfo.do?mi=12099&nttSn=1425972&bbsId=7544",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "Q10:8512014",
+      "name": "돌산중앙중학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "06 · 종업 및 졸업식",
+      "url": "https://dolsanjungang.jge.ms.kr/dolsanjungang_ms/schl/sv/schdulView/schdulCalendarView.do?mi=58012",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8722022",
+      "name": "비금동초등학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "01.07 졸업식 및 종업식",
+      "url": "https://bidong.jge.es.kr/bidong_es/main.do?sysId=bidong_es",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "N10:8231023",
+      "name": "대왕초등학교",
+      "date": "20270108",
+      "title": "학사일정",
+      "evidence": "08일 : 졸업식, 종업식",
+      "url": "http://bdaewang.cnees.kr/schdList.do?m=0207&s=bdaewang",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "N10:8191021",
+      "name": "서산대진초등학교",
+      "date": "20270105",
+      "title": "학사일정",
+      "evidence": "01일~31일 : 1[신정], 5[제 23회 졸업식, 솔바람 바다향기 축제]",
+      "url": "http://ssdje.cnees.kr/schdList.do?m=0205&s=ssdje",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "M10:8031035",
+      "name": "제천덕산초등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "졸업식 및 방학식",
+      "url": "https://school.cbe.go.kr/deoksan-e/M010308/index.do",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7902031",
+      "name": "마차중학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31 졸업 및 종업식",
+      "url": "https://macha.gwe.ms.kr/schedule/view.do?seq=1917852&m=0203",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7872028",
+      "name": "오저초등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "12.31 종업식 및 졸업식",
+      "url": "https://ojeo.gwe.es.kr/main.do",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7922032",
+      "name": "함백초등학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "7 종업식, 졸업식",
+      "url": "https://hambaek.gwe.es.kr/schedule/list.do?m=0202&s=hambaek",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "J10:7681009",
+      "name": "어유중학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "06 졸업식",
+      "url": "https://eoyu-m.goepj.kr/oyu-m/ps/schdul/selectSchdulInfo.do?mi=7029&schdulSeq=32038",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "S10:9111016",
+      "name": "명사초등학교",
+      "date": "20270212",
+      "title": "학사일정",
+      "evidence": "02.12 졸업식",
+      "url": "https://myongsa-p.gne.go.kr/myongsa-p/main.do",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "T10:9296095",
+      "name": "우도초등학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "07 · 수료식, 졸업식",
+      "url": "https://school.jje.go.kr/udo-e/schl/sv/schdulView/schdulCalendarView.do?mi=118485&schdlKndSn=118485&selectYearMonth=202701",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "N10:8291052",
+      "name": "당진중학교대호지분교장",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "07일 : 졸업식, 종업식",
+      "url": "http://www.daehoji.cnems.kr/schdList.do?m=0204&s=deahoji",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "N10:8241028",
+      "name": "오성초등학교",
+      "date": "20270107",
+      "title": "학사일정",
+      "evidence": "07일 : 종업식 및 졸업식",
+      "url": "http://osung-e.cnees.kr/schdList.do?m=0601&s=osung_e",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "M10:8031028",
+      "name": "수산초등학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "2027.01.06 졸업식, 종업식",
+      "url": "https://school.cbe.go.kr/soosan-e/M010402/list.do?y=2027&m=1",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7811004",
+      "name": "광판중학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "6 졸업/종업식",
+      "url": "https://cckpj.gwe.ms.kr/schedule/list.do?m=0301&s=cckpj",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7811021",
+      "name": "광판초등학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "6 겨울방학식 졸업식 학생성장평가 결과배부",
+      "url": "https://gwangpan.gwe.es.kr/schedule/list.do?m=0205&s=gwangpan",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7952014",
+      "name": "방산초등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "2026/12/31 ~ 2026/12/31 수료식, 10시 졸업식(영어실) (시간: 10:00)",
+      "url": "https://bangsan.gwe.es.kr/schedule/view.do?seq=1916061&m=0205",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7812102",
+      "name": "신포중학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31 제55회 졸업식/종업식(오전 10시) (시간: 10:00)",
+      "url": "https://sinpo.gwe.ms.kr/schedule/view.do?seq=1917224&m=0205",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7863049",
+      "name": "현성초등학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "01.06 2026학년도 종업식 및 졸업식",
+      "url": "https://hyunsung.gwe.es.kr/schedule/view.do?seq=1917500&m=0602",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "K10:7881041",
+      "name": "화촌초등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "12.31 졸업식 및 수료식",
+      "url": "https://hwachon.gwe.es.kr/schedule/view.do?seq=1916194&m=0202",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "E10:7351016",
+      "name": "삼성초등학교",
+      "date": "20261231",
+      "title": "학사일정",
+      "evidence": "31일 : ￭ 종업식 및 졸업식(급식 미실시)",
+      "url": "https://samsung.icees.kr/schdList.do?m=0201&s=samsunges",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "Q10:8572008",
+      "name": "석곡초등학교",
+      "date": "20270106",
+      "title": "학사일정",
+      "evidence": "06 · ∘제107회 졸업식(10:00~, 강당) (시간: 10:00)",
+      "url": "https://seokgok.jge.es.kr/seokgok_es/schl/sv/schdulView/schdulCalendarView.do?mi=134714",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "Q10:8612006",
+      "name": "화순이양중학교",
+      "date": "20270105",
+      "title": "학사일정",
+      "evidence": "01.05 졸업식/종업식",
+      "url": "https://iyang.jge.ms.kr/iyang_ms/main.do?sysId=iyang_ms",
+      "checked": "2026-12-23"
+    },
+    {
+      "id": "P10:8402034",
+      "name": "마령중학교",
+      "date": "20270205",
+      "title": "학사일정",
+      "evidence": "27.02.05 - 졸업식/종업식",
+      "url": "https://school.jbedu.kr/maryong-m/M010308/list?y=2027&m=2",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "P10:8352135",
+      "name": "웅포초등학교",
+      "date": "20261230",
+      "title": "가정통신문",
+      "evidence": "웅포초등학교 제107회 졸업장 수여식 -일시: 2026. 12. 30. (수) 11:00 -장소: 본교 시청각실 (시간: 11:00)",
+      "url": "https://school.jbedu.kr/ungpho/M010305/view/7009360",
+      "checked": "2026-12-22"
+    },
+    {
+      "id": "N10:8261079",
+      "name": "신리초등학교",
+      "date": "20261230",
+      "title": "학사일정",
+      "evidence": "30일 : 종업식 및 졸업식",
+      "url": "http://www.shinli.cnees.kr/schdList.do?m=0201&s=shinli",
+      "checked": "2026-12-22"
     }
   ]
 }
