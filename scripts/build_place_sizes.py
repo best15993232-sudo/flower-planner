@@ -60,8 +60,20 @@ def fnum(v):
         return None
 
 
-def grads_of(r):
-    """졸업 학년 학생 수: 부(초등부·중등부 등)가 없는 일반 열에서 학생이 있는 가장 높은 학년."""
+FINAL_GRADE = {"초등학교": 6, "중학교": 3, "고등학교": 3}
+
+
+def grads_of(r, kind=None):
+    """졸업 학년 학생 수.
+    초·중·고는 마지막 학년(초 6학년, 중·고 3학년) 열만 봐요. 그 열이 0이면 0을 돌려줘요
+    (신설 학교처럼 올해 졸업생이 없는 학교: '0명'과 '자료 없음(None)'은 다르게 다뤄요).
+    다른 학교(특수·각종학교 등)는 부가 없는 일반 열에서 학생이 있는 가장 높은 학년을 써요."""
+    final = FINAL_GRADE.get(kind)
+    if final:
+        k = f"{final}학년 학생수"
+        if k in r:
+            return num(r.get(k))
+        return None
     best = None
     for k, v in r.items():
         m = re.fullmatch(r"(\d)학년 학생수", k or "")
@@ -121,14 +133,14 @@ def main():
                 continue
             used[pick["id"]] = code
             z = {"students": total, "classes": num(r.get("학급수(계)")) or None, "year": int(a.year), "code": code}
-            g = grads_of(r)
-            if g:
-                z["grads"] = g
+            g = grads_of(r, pick.get("kind"))
+            if g is not None:
+                z["grads"] = g      # 0 = 졸업 학년 학생이 없음(신설 학교 등), 빠지면 = 자료 없음
             sizes[pick["id"]] = {k: v for k, v in z.items() if v is not None}
 
     doc = {"version": 1, "year": int(a.year),
            "source": f"학교알리미 공개용데이터 · 학년별·학급별 학생수 ({a.year}년 공시)",
-           "note": "1년에 한 번 갱신. students=전체 학생 수, grads=졸업 학년 학생 수, code=학교알리미 학교코드",
+           "note": "1년에 한 번 갱신. students=전체 학생 수, grads=졸업 학년 학생 수(0=올해 졸업생 없음, 없으면 자료 없음), code=학교알리미 학교코드",
            "sizes": sizes}
     with open(a.out, "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, separators=(",", ":"))
