@@ -7542,6 +7542,33 @@
       "evidence": "30일 : 종업식 및 졸업식",
       "url": "http://www.shinli.cnees.kr/schdList.do?m=0201&s=shinli",
       "checked": "2026-12-22"
+    },
+    {
+      "id": "J10:7531149",
+      "name": "김포제일고등학교",
+      "date": "20270203",
+      "title": "가정통신문",
+      "evidence": "2026학년도 제76회 졸업식 안내 — 일시: 2027.2.3.(수) 11:00~12:00, 장소: 본교 3층 체육관(강당)",
+      "url": "https://gimpojeil-h.gpoe.kr/gimpojeil-h/na/ntt/selectNttInfo.do?mi=2222&bbsId=792&nttSn=1152286",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "J10:7751196",
+      "name": "동백중학교",
+      "date": "20270107",
+      "title": "공지사항",
+      "evidence": "2026학년도 제21회 졸업장 수여식 — 일시: 2027. 1. 7.(목) 10:30, 장소: 3학년 각 교실",
+      "url": "https://dongbaek-m.goeyi.kr/dongbaek-m/na/ntt/selectNttInfo.do?mi=10253&bbsId=5742&nttSn=1592388",
+      "checked": "2026-12-28"
+    },
+    {
+      "id": "J10:7531045",
+      "name": "판곡고등학교",
+      "date": "20270107",
+      "title": "가정통신문",
+      "evidence": "2026학년도 학기말 학사일정 변경 안내 — 1/7(목) 3학년 졸업식",
+      "url": "https://www.goegn.kr/pangok-h/na/ntt/selectNttInfo.do?mi=2680&bbsId=2270&nttSn=1426995",
+      "checked": "2026-12-28"
     }
   ]
 }

@@ -60,8 +60,9 @@ def site_of(raw, st):
     return raw, st.get("fails", 0) >= 2
 
 
-def build(schools_doc, univ_doc, sources_doc, sizes, webst=None, notices=None, hidden=None):
+def build(schools_doc, univ_doc, sources_doc, sizes, webst=None, notices=None, hidden=None, no_grad=None):
     hidden = hidden or {}
+    no_grad = no_grad or set()
     webst = webst or {}
     notices = {n["id"]: n for n in (notices or [])}
     places, events = [], []
@@ -97,6 +98,10 @@ def build(schools_doc, univ_doc, sources_doc, sizes, webst=None, notices=None, h
             e.pop("candidates", None); e.pop("rawNames", None)
             e["source"] = {"kind": "school_notice", "title": n.get("title") or "학교 공지", "url": n.get("url") or "",
                            "checked": n.get("checked"), "neisDate": neis_date, "neisChecked": s.get("checked")}
+        if (s["id"] in no_grad or ((sizes.get(s["id"]) or {}).get("grads") == 0 and str((sizes.get(s["id"]) or {}).get("year")) == TERM)) and e["status"] not in ("registered", "confirmed"):
+            # 졸업 학년 학생이 0명(신설 학교 등): 올해 졸업식이 없어요. 학교는 그대로 두고 졸업식 집계·재확인에서만 빠져요
+            e["status"] = "no_grad"
+            e.pop("candidates", None); e.pop("rawNames", None)
         if s.get("winter"): e["winterStart"] = s["winter"]
         if s.get("prevDates"):
             e["history"] = [{"from": s["prevDates"], "at": s.get("changedAt")}]
@@ -156,7 +161,10 @@ def main():
     webst = (load(D("website_status.json"), {}) or {}).get("sites", {})
     notices = (load(D("school_notices.json"), {}) or {}).get("notices", [])
     hidden = (load(D("hidden_places.json"), {}) or {}).get("hidden", {})
-    places, events = build(schools_doc, univ_doc, sources, sizes, webst, notices, hidden)
+    ng = load(D("no_grad.json"), {}) or {}
+    # 졸업 학년이 없는 학교(신설 등). 학년도(term)가 TERM 과 같을 때만 써요: 새 학년도엔 저절로 무시돼요
+    no_grad = {x["id"] for x in ng.get("schools", [])} if str(ng.get("term")) == TERM else set()
+    places, events = build(schools_doc, univ_doc, sources, sizes, webst, notices, hidden, no_grad)
     dongs = (load(D("place_dongs.json"), {}) or {}).get("dongs", {})   # 옛 주소 동 이름(검색용)
     for p in places:
         if dongs.get(p["id"]): p["dong"] = dongs[p["id"]]

@@ -1,19 +1,19 @@
 {
  "about": "지역 페이지 기록(내용 지문과 마지막 변경일). scripts/build_area_pages.py 가 관리해요.",
- "total": 12507,
- "dated": 11722,
+ "total": 12471,
+ "dated": 11725,
  "pages": {
   "area/11.html": {
-   "hash": "4d10397bde3232ee",
-   "changed": "2026-12-25"
+   "hash": "55ffad06e495c9f4",
+   "changed": "2026-12-28"
   },
   "area/11110.html": {
    "hash": "d11a740b70a3e391",
    "changed": "2026-12-25"
   },
   "area/11140.html": {
-   "hash": "a06ac6e136c67446",
-   "changed": "2026-12-25"
+   "hash": "8817a637ecfa4b81",
+   "changed": "2026-12-28"
   },
   "area/11170.html": {
    "hash": "f495b3a64eafc15c",
@@ -64,8 +64,8 @@
    "changed": "2026-12-23"
   },
   "area/11470.html": {
-   "hash": "8c06c7c9b161295c",
-   "changed": "2026-12-23"
+   "hash": "c20e83ed514f3809",
+   "changed": "2026-12-28"
   },
   "area/11500.html": {
    "hash": "59b515b9d866f7e0",
@@ -84,8 +84,8 @@
    "changed": "2026-12-20"
   },
   "area/11590.html": {
-   "hash": "ca3e0f46d5eafec4",
-   "changed": "2026-12-23"
+   "hash": "7b6854fe3e0abd1a",
+   "changed": "2026-12-28"
   },
   "area/11620.html": {
    "hash": "51c99c4248620ed1",
@@ -108,8 +108,8 @@
    "changed": "2026-12-23"
   },
   "area/12.html": {
-   "hash": "a8735ed760ba7c89",
-   "changed": "2026-12-25"
+   "hash": "bc80e76857fdafcc",
+   "changed": "2026-12-28"
   },
   "area/12110.html": {
    "hash": "a0beb94112518282",
@@ -208,8 +208,8 @@
    "changed": "2026-12-23"
   },
   "area/12850.html": {
-   "hash": "cbc8837fdbbf1939",
-   "changed": "2026-12-25"
+   "hash": "9a625f1132a1f420",
+   "changed": "2026-12-28"
   },
   "area/12860.html": {
    "hash": "b4e37a9b5b1a5289",
@@ -328,16 +328,16 @@
    "changed": "2026-11-20"
   },
   "area/28.html": {
-   "hash": "d0b44ca9f57c90ab",
-   "changed": "2026-12-25"
+   "hash": "3b961deb6d3ae384",
+   "changed": "2026-12-28"
   },
   "area/28125.html": {
    "hash": "2764be7b7bb017e4",
    "changed": "2026-12-23"
   },
   "area/28155.html": {
-   "hash": "442840c8246ebbd1",
-   "changed": "2026-12-25"
+   "hash": "2a597f39181e9ea6",
+   "changed": "2026-12-28"
   },
   "area/28177.html": {
    "hash": "db70133517eac341",
@@ -428,24 +428,24 @@
    "changed": "2026-12-25"
   },
   "area/41.html": {
-   "hash": "bd87777fd81eb080",
-   "changed": "2026-12-25"
+   "hash": "1c79f17402a975d1",
+   "changed": "2026-12-28"
   },
   "area/41111.html": {
    "hash": "994984e3f518e1da",
    "changed": "2026-12-23"
   },
   "area/41113.html": {
-   "hash": "b1909da2c56e9163",
-   "changed": "2026-12-23"
+   "hash": "ebcf5fdf602dab46",
+   "changed": "2026-12-28"
   },
   "area/41115.html": {
    "hash": "9048666780bca0ff",
    "changed": "2026-12-23"
   },
   "area/41117.html": {
-   "hash": "ce152361c41b26c2",
-   "changed": "2026-12-23"
+   "hash": "4340f24062792be6",
+   "changed": "2026-12-28"
   },
   "area/41131.html": {
    "hash": "0a00dceff2f52c26",
@@ -488,8 +488,8 @@
    "changed": "2026-12-23"
   },
   "area/41220.html": {
-   "hash": "6df80f3f365c675e",
-   "changed": "2026-12-24"
+   "hash": "b2fb21841b82e380",
+   "changed": "2026-12-28"
   },
   "area/41250.html": {
    "hash": "6aa226dc7590ce22",
@@ -524,12 +524,12 @@
    "changed": "2026-12-23"
   },
   "area/41360.html": {
-   "hash": "dfc2993e71baf792",
-   "changed": "2026-12-25"
+   "hash": "034695e015a7159a",
+   "changed": "2026-12-28"
   },
   "area/41370.html": {
-   "hash": "b0bdf4522409b5e6",
-   "changed": "2026-12-23"
+   "hash": "7d1e1224776b7db0",
+   "changed": "2026-12-28"
   },
   "area/41390.html": {
    "hash": "7838fb1ccb9ebc16",
@@ -540,28 +540,28 @@
    "changed": "2026-12-24"
   },
   "area/41430.html": {
-   "hash": "67774249e90bc9ce",
-   "changed": "2026-12-23"
+   "hash": "2a87bf923cddbab7",
+   "changed": "2026-12-28"
   },
   "area/41450.html": {
-   "hash": "2fb3dc77aadcad6c",
-   "changed": "2026-11-26"
+   "hash": "417bca93dad2ce4f",
+   "changed": "2026-12-28"
   },
   "area/41461.html": {
-   "hash": "598a095cceb24c19",
-   "changed": "2026-12-23"
+   "hash": "ad1960fb54843150",
+   "changed": "2026-12-28"
   },
   "area/41463.html": {
-   "hash": "55bf1f6c9a7cbad7",
-   "changed": "2026-12-23"
+   "hash": "2bb22ae7b589085b",
+   "changed": "2026-12-28"
   },
   "area/41465.html": {
    "hash": "201d513e9d6d5c8e",
    "changed": "2026-12-23"
   },
   "area/41480.html": {
-   "hash": "b733410df828a085",
-   "changed": "2026-12-25"
+   "hash": "b81eab63fea6cdc8",
+   "changed": "2026-12-28"
   },
   "area/41500.html": {
    "hash": "be19a28f33308a80",
@@ -572,28 +572,28 @@
    "changed": "2026-12-23"
   },
   "area/41570.html": {
-   "hash": "2a25f860ed177796",
-   "changed": "2026-12-23"
+   "hash": "426244dd0fd00923",
+   "changed": "2026-12-28"
   },
   "area/41591.html": {
    "hash": "34c9ab88261b34a6",
    "changed": "2026-12-23"
   },
   "area/41593.html": {
-   "hash": "6fbd7b49d48d7897",
-   "changed": "2026-12-23"
+   "hash": "ec10f0dd2aab2b9a",
+   "changed": "2026-12-28"
   },
   "area/41595.html": {
    "hash": "d3441ef4c35f8f3b",
    "changed": "2026-11-20"
   },
   "area/41597.html": {
-   "hash": "7e9e7f0f28140afd",
-   "changed": "2026-12-23"
+   "hash": "6f697cc65442b17b",
+   "changed": "2026-12-28"
   },
   "area/41610.html": {
-   "hash": "f0433aa63d891926",
-   "changed": "2026-12-23"
+   "hash": "d534168a444f351c",
+   "changed": "2026-12-28"
   },
   "area/41630.html": {
    "hash": "30ca517f1a016a07",
@@ -620,12 +620,12 @@
    "changed": "2026-12-23"
   },
   "area/43.html": {
-   "hash": "b242b62fdd2d01a1",
-   "changed": "2026-12-25"
+   "hash": "bbcee19c7baf860c",
+   "changed": "2026-12-28"
   },
   "area/43111.html": {
-   "hash": "285b1d159cedd825",
-   "changed": "2026-12-24"
+   "hash": "0b3582530c08a820",
+   "changed": "2026-12-28"
   },
   "area/43112.html": {
    "hash": "dc4deac4e1f63e5b",
@@ -748,12 +748,12 @@
    "changed": "2026-12-23"
   },
   "area/47.html": {
-   "hash": "8069dc7dec8e753e",
-   "changed": "2026-12-25"
+   "hash": "c09e53b2b7c83b47",
+   "changed": "2026-12-28"
   },
   "area/47111.html": {
-   "hash": "63f7193b5522d906",
-   "changed": "2026-12-13"
+   "hash": "13008663dd36a357",
+   "changed": "2026-12-28"
   },
   "area/47113.html": {
    "hash": "b600677b6bf65c3e",
@@ -772,8 +772,8 @@
    "changed": "2026-12-24"
   },
   "area/47190.html": {
-   "hash": "af49d8c00fd54dc8",
-   "changed": "2026-12-23"
+   "hash": "8873f6a5f0d56c40",
+   "changed": "2026-12-28"
   },
   "area/47210.html": {
    "hash": "52324e0a57dbd29a",
@@ -844,8 +844,8 @@
    "changed": "2026-12-23"
   },
   "area/48.html": {
-   "hash": "3f43b32a5916e146",
-   "changed": "2026-12-25"
+   "hash": "6ea1d7a937fd301d",
+   "changed": "2026-12-28"
   },
   "area/48121.html": {
    "hash": "edb9bbd5f1539ade",
@@ -892,8 +892,8 @@
    "changed": "2026-12-25"
   },
   "area/48330.html": {
-   "hash": "2df28184296c1ab6",
-   "changed": "2026-12-23"
+   "hash": "48acf9b29b139692",
+   "changed": "2026-12-28"
   },
   "area/48720.html": {
    "hash": "89e64e04b72c39f1",
@@ -948,16 +948,16 @@
    "changed": "2026-12-23"
   },
   "area/51.html": {
-   "hash": "7a5b8df7c7dc0718",
-   "changed": "2026-12-25"
+   "hash": "f87964882a93cee5",
+   "changed": "2026-12-28"
   },
   "area/51110.html": {
    "hash": "07404733a551c721",
    "changed": "2026-12-25"
   },
   "area/51130.html": {
-   "hash": "2b769e2775584958",
-   "changed": "2026-12-23"
+   "hash": "936337d1558667e4",
+   "changed": "2026-12-28"
   },
   "area/51150.html": {
    "hash": "51698c9bb5dcdaf4",
@@ -1088,7 +1088,7 @@
    "changed": "2026-12-25"
   },
   "area/index.html": {
-   "hash": "a921c2d4b2a58d85",
+   "hash": "ac8475eef4d1d8b3",
    "changed": "2026-12-28"
   },
   "qna.html": {

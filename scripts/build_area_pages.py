@@ -77,6 +77,7 @@ def collect():
         code = r[0]
         if r[3].startswith("a") or code not in names: names[code] = r[2]
         e = ev.get(p["id"], {})
+        if e.get("status") == "no_grad": continue     # 올해 졸업생이 없는 학교(신설 등)는 졸업식 페이지에 넣지 않아요
         d = e.get("date")
         src = (e.get("source") or {}).get("kind")
         s = {"id": p["id"], "name": p["name"], "kind": kind_of(p), "code": code, "date": d,

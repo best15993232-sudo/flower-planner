@@ -708,7 +708,7 @@ const SIDO_SHORT={'서울특별시':'서울','부산광역시':'부산','대구�
 /* 장소(places.json) + 행사(events.json) → 화면용 학교 객체.
    지금 화면은 장소마다 '졸업식' 행사 하나를 보여줘요. 행사는 s.events 에 모두 들어 있어요. */
 const GENDER_TEXT={co:'남녀공학',m:'남학교',f:'여학교'};
-const EV_STATUS={registered:'Graduation found in NEIS',confirmed:'univ_confirmed',review_multiple:'Review: multiple graduation dates',review_name:'Review: ambiguous event name',missing:'Graduation not yet found',no_data:'No calendar data',not_queried:'not_queried'};
+const EV_STATUS={registered:'Graduation found in NEIS',confirmed:'univ_confirmed',review_multiple:'Review: multiple graduation dates',review_name:'Review: ambiguous event name',missing:'Graduation not yet found',no_data:'No calendar data',no_grad:'No graduating class',not_queried:'not_queried'};
 const evIdOf=(placeId,type='graduation')=>(type==='graduation'?'grad':type)+':'+placeId+':'+TERM;
 let TERM='2026';
 function joinPlaces(places,events){
@@ -756,6 +756,7 @@ function stText(s){
   if(s.status==='Review: ambiguous event name')return['행사명 확인 필요','warn'];
   if(s.status==='Graduation not yet found')return['졸업일 미등록','muted'];
   if(s.status==='No calendar data')return['학사일정 자료 없음','muted'];
+  if(s.status==='No graduating class')return['올해 졸업생 없음 (신설 학교)','muted'];
   return['아직 조회 전','muted'];
 }
 const safeUrl=u=>{u=String(u||'').trim();if(!u)return '';if(!/^https?:\/\//i.test(u))u='https://'+u;try{new URL(u);return u}catch{return ''}};
@@ -820,6 +821,7 @@ function filtered(){
     if(st.status==='confirmed'&&!isOk(s))return false;
     if(st.status==='pending'&&(isOk(s)||isNQ(s)))return false;
     if(q){const h=norm(s.name+s.address+s.dong);if(!qs.every(w=>h.includes(w)))return false}   // 이름·도로명 주소·옛 주소 동 이름
+    if(s.status==='No graduating class'&&!q)return false;   // 올해 졸업생이 없는 학교(신설 등)는 이름으로 찾을 때만 보여요
     if(!rangeOK(s,!!q))return false;
     if(LOC){   // 기준 위치가 있으면 반경 안만. 학교 이름을 검색할 때는 전국에서 찾아요
       if(!Number.isFinite(s.lat))return false;
