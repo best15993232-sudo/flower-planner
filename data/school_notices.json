@@ -7569,6 +7569,24 @@
       "evidence": "2026학년도 학기말 학사일정 변경 안내 — 1/7(목) 3학년 졸업식",
       "url": "https://www.goegn.kr/pangok-h/na/ntt/selectNttInfo.do?mi=2680&bbsId=2270&nttSn=1426995",
       "checked": "2026-12-28"
+    },
+    {
+      "id": "E10:7321025",
+      "name": "인천문학초등학교",
+      "date": "20270105",
+      "title": "학사일정",
+      "evidence": "2027년 1월 행사내용 — 05일 : 종업식, 졸업식",
+      "url": "https://munhak.icees.kr/schdList.do?m=0202&s=munhak",
+      "checked": "2026-12-29"
+    },
+    {
+      "id": "E10:7341055",
+      "name": "인천장수초등학교",
+      "date": "20270107",
+      "title": "공지사항",
+      "evidence": "2026학년도 제36회 졸업식 안내 — 일시: 2027년 1월 7일(목) 오전 10시, 장소: 본교 구름놀터(강당)",
+      "url": "https://jangsu.icees.kr/boardCnts/updateCnt.do?action=view&boardID=29309&boardSeq=34453686&lev=0&m=020101&viewBoardID=29309",
+      "checked": "2026-12-29"
     }
   ]
 }
