@@ -263,7 +263,10 @@ details summary::after{content:" ▾"}
 .need .pills button[aria-pressed=true]{background:#fff;color:var(--brand);border-color:#fff}
 .need .big2{font-size:28px;font-weight:700;letter-spacing:-.6px}
 .need p{margin:4px 0 0;font-size:12.5px;opacity:.9;line-height:1.6}
-.pasthead{font-size:14px;color:var(--ink3);margin:26px 2px 10px;padding-top:14px;border-top:1px dashed var(--line)}
+.pasttoggle{display:flex;align-items:center;gap:8px;width:100%;min-height:48px;margin:22px 0 12px;padding:0 16px;border:1px dashed var(--line);border-radius:12px;background:none;color:var(--ink2);font-size:14px;font-weight:700;text-align:left}
+.pasttoggle span:not(.caret2){font-weight:500;color:var(--ink3);font-size:13px}
+.pasttoggle .caret2{margin-left:auto;transition:transform .15s}
+.pasttoggle[aria-expanded=true] .caret2{transform:rotate(180deg)}
 .sheet-x{position:absolute;top:10px;right:12px;width:44px;height:44px;border-radius:22px;font-size:18px;color:var(--ink2);background:#f1f2ee}
 .sheet{position:fixed}
 .filterbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 12px}
@@ -1022,25 +1025,27 @@ function planSummary(g,keys,total){
   const noQty=inN.reduce((a,d)=>a+g[d].filter(r=>!(+r.qty)).length,0);
   const label={1:'내일',3:'3일',7:'일주일',14:'2주'}[NEED_DAYS]||NEED_DAYS+'일';
   const busy=up.filter(d=>g[d].length>=2);
+  const upSchools=up.reduce((a,d)=>a+g[d].length,0), upQty=up.reduce((a,d)=>a+qtyOf(d),0);   // 지난 일정은 빼고 세요
   return `<div class="need">
       <div class="pills" id="needPills">${[1,3,7,14].map(n=>`<button type="button" data-need="${n}" aria-pressed="${n===NEED_DAYS}">${{1:'내일',3:'3일',7:'일주일',14:'2주'}[n]}</button>`).join('')}</div>
       <div>${NEED_DAYS===1?'내일까지':`앞으로 ${label} 안에`} 만들 꽃다발</div>
       <div class="big2">${needQty.toLocaleString('ko-KR')}개</div>
       <p>${needSchools?`${needSchools}곳 졸업식 기준이에요.`:'이 기간에 담은 졸업식이 없어요.'}${noQty?` 수량을 아직 안 적은 학교가 ${noQty}곳 있어요.`:''} 장 보는 주기에 맞춰 기간을 골라 보세요.</p>
     </div>
-    <div class="sum"><div><b>${saved.length}곳</b><span>담은 학교</span></div><div><b>${total.toLocaleString('ko-KR')}개</b><span>전체 꽃다발 수량</span></div></div>
-    ${up.length?`<div class="plansum"><h4>일정 한눈에<small>${busy.length?`같은 날 여러 곳: ${busy.length}일`:'날짜를 누르면 이동해요'}</small></h4>${rows}${past?`<p class="hint" style="margin:8px 0 0">지난 일정 ${past}일은 아래에 있어요.</p>`:''}</div>`:''}`;
+    <div class="sum"><div><b>${upSchools}곳</b><span>${past?`담은 ${saved.length}곳 중 남은 학교`:'담은 학교'}</span></div><div><b>${upQty.toLocaleString('ko-KR')}개</b><span>${past?'앞으로 만들 꽃다발':'전체 꽃다발 수량'}</span></div></div>
+    ${up.length?`<div class="plansum"><h4>일정 한눈에<small>${busy.length?`같은 날 여러 곳: ${busy.length}일`:'날짜를 누르면 이동해요'}</small></h4>${rows}${past?`<p class="hint" style="margin:8px 0 0">지난 일정 ${saved.length-upSchools}곳은 맨 아래 ‘지난 일정 보기’에 접어 두었어요.</p>`:''}</div>`:''}`;
 }
 const OPEN_R=new Set();   // 내 일정에서 펼쳐 둔 카드
+let SHOW_PAST=false;      // 지난 일정은 접어 두고, '지난 일정 보기'를 눌렀을 때만 보여요
 function renderPlan(){
   const el=$('plan');
   if(!saved.length){el.innerHTML=`<div class="empty"><img class="emptyimg" src="images/freesia-empty.png" alt="" onerror="this.remove()">아직 담은 일정이 없어요.<br>학교를 찾아 ‘담기’를 눌러 보세요.<br><button class="btn" data-go="find" style="max-width:240px;margin-left:auto;margin-right:auto">학교 찾으러 가기</button></div>${backupHtml()}`;return}
   const g={};saved.forEach(r=>(g[r.date]??=[]).push(r));
   const keys=Object.keys(g).sort();
   const total=saved.reduce((a,r)=>a+(+r.qty||0),0);
-  const first=keys.find(k=>dday(k)[0]!=='지남')||keys[0];
-  el.innerHTML=`<div id="psum">${planSummary(g,keys,total)}</div>${promoHtml('plan')}`+
-  [...keys.filter(d=>daysFromToday(d)>=0),...keys.filter(d=>daysFromToday(d)<0).reverse()].map((d,i,arr)=>{const [dd]=dday(d);const pastHead=daysFromToday(d)<0&&(i===0||daysFromToday(arr[i-1])>=0)?'<h3 class="pasthead">지난 일정</h3>':'';return `${pastHead}<section class="group" id="day-${d}"><h3>${fmt(d)}<small class="${daysFromToday(d)>14||daysFromToday(d)<0?'far':''}">${dd} · ${g[d].length}곳</small></h3>${g[d].map(r=>{
+  /* 가까운 졸업식부터 위에. 지난 일정은 맨 아래에 접어 둬요 */
+  const upK=keys.filter(d=>daysFromToday(d)>=0), pastK=keys.filter(d=>daysFromToday(d)<0).reverse();
+  const grp=d=>{const [dd]=dday(d);return `<section class="group" id="day-${d}"><h3>${fmt(d)}<small class="${daysFromToday(d)>14||daysFromToday(d)<0?'far':''}">${dd} · ${g[d].length}곳</small></h3>${g[d].map(r=>{
     const s=BY.get(r.schoolId);const ch=changeOf(r);
     const chHtml=ch?`<div class="chg">${s&&s.notice&&!ch.gone&&ch.to===s.dates[0]?`<b>${ic('warn',15)} 학교 공지에 다른 날짜가 나왔어요</b><p>담아둔 날짜 <b style="display:inline">${esc(fmt(r.date))}</b> (나이스) → 학교 ${esc(s.notice.title||'공지')} 날짜 <b style="display:inline">${esc(fmt(ch.to))}</b><br>학교 공지를 직접 확인해 주세요.${safeUrl(s.notice.url)?` <a href="${esc(safeUrl(s.notice.url))}" target="_blank" rel="noopener noreferrer">공지 원문 보기</a>`:''}</p>`:`<b>${ic('warn',15)} 나이스 일정이 바뀌었어요</b><p>담아둔 날짜 <b style="display:inline">${esc(fmt(r.date))}</b> → ${ch.gone?'지금은 <b style="display:inline">졸업식 날짜가 한 개로 확인되지 않아요</b>':'새 날짜 <b style="display:inline">'+esc(fmt(ch.to))+'</b>'}${ch.when?` (${esc(ch.when.slice(5).replace('-','/'))} 변경 확인)`:''}<br>학교 공지로 실제 날짜를 확인해 주세요.</p>`}<div class="sactions">${ch.gone?'':`<button class="btn sm" data-move="${esc(r.id)}">${esc(fmt(ch.to))}로 옮기기</button>`}<button class="btn line sm" data-ack="${esc(r.id)}">그대로 둘게요</button></div></div>`:'';
     const open=OPEN_R.has(r.id)||!!ch,g=s?genderOf(s):'co';
@@ -1054,12 +1059,18 @@ function renderPlan(){
       <textarea class="memo" data-memo="${esc(r.id)}" placeholder="메모를 적으면 자동으로 저장돼요 (예: 10시 시작, 정문 앞 혼잡)">${esc(r.note||'')}</textarea><div class="memo-ok" data-ind="${esc(r.id)}">✓ 자동 저장됨</div>
       <div class="sl-acts">${s?`<a class="btn line sm" href="${esc(wayUrl(s))}" target="_blank" rel="noopener noreferrer">${ic('car',16)} 길찾기</a><button class="btn line sm" data-mapview="${esc(r.schoolId)}">${ic('map',16)} 지도·로드뷰</button>${site?`<a class="btn line sm" href="${esc(site)}" target="_blank" rel="noopener noreferrer">${ic('school',16)} 학교 홈페이지</a>`:`<a class="btn line sm" href="https://map.kakao.com/link/search/${encodeURIComponent(s.name+' '+s.address)}" target="_blank" rel="noopener noreferrer">${ic('search',16)} 학교 검색</a>`}`:''}<button class="btn danger sm" data-del="${esc(r.id)}">삭제</button></div>
     </div>
-    </article>`}).join('')}</section>`}).join('')+backupHtml();
+    </article>`}).join('')}</section>`};
+  const pastN=pastK.reduce((a,d)=>a+g[d].length,0);
+  el.innerHTML=`<div id="psum">${planSummary(g,keys,total)}</div>${promoHtml('plan')}`+
+    (upK.length?upK.map(grp).join(''):`<div class="empty" style="padding:28px 12px">다가오는 졸업식이 없어요.<br>학교를 찾아 ‘담기’를 눌러 보세요.<br><button class="btn" data-go="find" style="max-width:240px;margin-left:auto;margin-right:auto">학교 찾으러 가기</button></div>`)+
+    (pastK.length?`<button type="button" class="pasttoggle" data-pasttoggle aria-expanded="${SHOW_PAST}">지난 일정 ${SHOW_PAST?'접기':'보기'} <span>${pastN}곳</span><span class="caret2" aria-hidden="true">▾</span></button><div class="pastwrap"${SHOW_PAST?'':' hidden'}>${pastK.map(grp).join('')}</div>`:'')+
+    backupHtml();
 }
 function backupHtml(){return `<div class="backup"><b style="font-size:14px">일정 백업</b><p>일정은 이 기기의 브라우저에만 저장돼요. 기록을 지우면 사라질 수 있으니 가끔 백업해 두세요.</p><div class="row"><button class="btn soft sm" data-export>${ic('down',16)} 백업하기</button><button class="btn line sm" data-import>${ic('up',16)} 불러오기</button></div></div>`}
 function setQty(id,v){const r=saved.find(x=>x.id===id);if(!r)return;r.qty=Math.max(0,Math.min(9999,Math.floor(+v||0)));persist();return r.qty}
 function updateTotal(){const ps=$('psum');if(!ps)return;const g={};saved.forEach(r=>(g[r.date]??=[]).push(r));ps.innerHTML=planSummary(g,Object.keys(g).sort(),saved.reduce((a,r)=>a+(+r.qty||0),0))}   // 수량을 바꾸면 위쪽 요약도 바로 바뀌어요
 $('plan').addEventListener('click',e=>{
+  if(e.target.closest('[data-pasttoggle]')){SHOW_PAST=!SHOW_PAST;renderPlan();return}
   const np=e.target.closest('[data-need]');
   if(np){NEED_DAYS=+np.dataset.need;try{localStorage.setItem('fp-need-days',NEED_DAYS)}catch{}renderPlan();return}
   const jp=e.target.closest('[data-jump]');
